@@ -46,39 +46,42 @@ yaml::read_yaml("op-definition.yml") |>
 
 ```
 
-## Research Hypothesis
+## Research Hypotheses
 
-The proposed research encompasses three main topics of interest, and the
-hypotheses are ordered accordingly.
+Three alternative hypotheses are proposed, each corresponding to a research
+question. Variables forming a single construct are grouped into one statement.
 
 ::: {.content-visible when-profile="rug"}
 
 1. Scoping review on resilience and mental health  
-   *H~1~:* Resilience acts as a moderator of stressors and psychological
+   *H1:* Resilience acts as a moderator of stressors and psychological
    outcomes.
 1. Exploring the trend of medication uses   
-   *H~1~:* There exists a seasonal pattern on the overtime trend of
+   *H1:* There exists a seasonal pattern on the overtime trend of
    psychopharmaca uses.
 1. Exploring the mental health profile before and during the pandemic  
-   *H~1~:* The health perception is nuanced towards the change of environmental
+   *H1:* The health perception is nuanced towards the change of environmental
    stressors and moderated by individual traits.
 1. Cost-effectiveness analysis of policy measures to increase resilience  
-   *H~1~:* Policies acting on institutional entities influence individual
+   *H1:* Policies acting on institutional entities influence individual
    resilience.
 1. Survey on mental resilience, burnout, and depression  
-   *H~1~:* The resilient state is a moderator of stressor and psychological
+   *H1:* The resilient state is a moderator of stressor and psychological
    disorders.
 
 :::
 
 ::: {.content-visible when-profile="proposal"}
 
-1. What is the association between outcome-based resilience, measured via residual approach, and state resilience, measured with CD-RISC?  
-   *H~11~:* Outcome-based resilience is positively correlated with state resilience.
-1. What is the association between perceived stress and each mental health outcome: depression, anxiety, and burnout?  
-   *H~12a~:* Perceived stress is positively associated with depression, anxiety, and burnout
-1. Does state resilience moderate the association between stress and each mental health outcome: depression, anxiety, and burnout?  
-   *H~13a~:* State resilience moderates the relationship between perceived stress and depression, anxiety, and burnout.
+**HA1.** There is a positive association between outcome-based resilience and
+state resilience.
+
+**HA2.** Stressor exposure is positively associated with depression, anxiety,
+and burnout.
+
+**HA3.** State resilience moderates the association between stressor exposure
+and depression, anxiety, and burnout, such that the association is weaker at
+higher levels of state resilience.
 
 :::
 
