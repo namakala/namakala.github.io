@@ -39,9 +39,9 @@ This research is primarily concerned with examining how variation in resilience 
 
 ::: {.content-visible when-profile="proposal"}
 
-1. What is the association between outcome-based resilience, measured via residual approach, and state resilience, measured with CD-RISC?
-1. What is the association between perceived stress and each mental health outcome: depression, anxiety, and burnout?
-1. Does state resilience moderate the association between stress and each mental health outcome: depression, anxiety, and burnout?
+1. What is the association between outcome-based resilience, measured via the residual approach, and state resilience, measured with the Resilience Evaluation Scale (RES)?
+1. What is the association between stressor exposure, considered separately for each stressor family, and each mental health outcome: depression, anxiety, and burnout?
+1. Does state resilience, measured with the Resilience Evaluation Scale (RES), moderate the association between stressor exposure and each mental health outcome: depression, anxiety, and burnout?
 
 :::
 
@@ -49,7 +49,7 @@ This research is primarily concerned with examining how variation in resilience 
 
 ### General Objectives
 
-This research aims to delineate the influence of state resilience as a buffer of general health stressors in eliciting depression, anxiety, and burnout.
+This research aims, first, to compare outcome-based resilience against state resilience measured with the Resilience Evaluation Scale (RES); second, to estimate how stressor exposure relates to depression, anxiety, and burnout; and third, to determine whether state resilience buffers the association between stressor exposure and those outcomes.
 
 ::: {.content-hidden}
 
@@ -64,10 +64,10 @@ This research poses three specific objectives, each is focused as a separate
 investigation:
 
 1. To examine the relationship between outcome-based and state resilience in order to assess their convergent and divergent validity.  
-   - Measure the distribution of state resilience in the sampled Indonesian population using a validated instrument.  
+   - Measure the distribution of state resilience in the sampled Indonesian population with the Resilience Evaluation Scale (RES).  
    - Derive outcome-based resilience scores using the residual approach.
-1. To estimate the association between perceived stress and each mental health outcome: depression, anxiety, and burnout.
-1. To evaluate whether state resilience moderates the association between perceived stress and each mental health outcome: depression, anxiety, and burnout.
+1. To estimate the association between stressor exposure, considered separately for each stressor family, and each mental health outcome: depression, anxiety, and burnout.
+1. To evaluate whether state resilience moderates the association between stressor exposure and each mental health outcome: depression, anxiety, and burnout.
 
 ::: {.content-visible when-profile="rug"}
 
