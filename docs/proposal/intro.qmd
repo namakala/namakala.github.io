@@ -96,25 +96,25 @@ The second contribution concerns measurement of exposure. Two stressor families 
 
 The third contribution concerns outcomes. Depression, anxiety and burnout are modelled as related but non-interchangeable outcomes, extending earlier Indonesian burnout work beyond healthcare workers to a general working-age population.
 
-## Appeals
+## Benefits
 
+This research offers benefits at four levels: the institution, participants and the community, policy and practice, and the scientific community.
 
-This research focuses on the data mining process, especially to generate new insight and knowledge (knowledge mining).  The tools used in this research shall be free to access under an open-source license, with some restriction to the source code of a more specific use cases, which will be protected under a closed-source license. The highlight of the proposed model is to use agent-based model as a general modelling framework using a graph object as its input. The following subsections shall further elaborate how the general framework and knowledge mining process can be beneficial for the institution, researchers, and general audiences.
+### Benefits for the Institution
 
-### Appeals to the Institution
+The institution gains a worked example of how a cross-sectional survey and a qualitative phase can be combined within a single doctoral programme. The study produces a reusable measurement protocol for the Resilience Evaluation Scale (RES) in an Indonesian working-age population, together with documented field procedures for online recruitment and follow-up. These outputs support future research and teaching activity within the institution without requiring new infrastructure.
 
+### Benefits for Participants and the Community
 
-Firstly, this research aims to disentangle the general framework of agent-based modelling in a graph object. The general modelling framework will be useful in various cases representable as a graph object, especially a knowledge graph.  This framework is beneficial for the institution, since a patent for specific use cases would be applicable.
+There is no direct clinical or financial benefit for participants in this study. Participation is voluntary and does not replace routine care. Respondents who screen positive on any of the mental health instruments are given information about available mental health services so that they can seek support if they wish. Participants in the qualitative phase receive a summary of the findings after the analysis is complete.
 
-### Appeals to the Researchers
+### Benefits for Policy and Practice
 
+By examining stressor exposure and resilience separately, the study identifies which stressor domains are most strongly associated with depression, anxiety, and burnout in the sampled population. This may help practitioners direct screening and support towards the domains that matter most. The study does not make any effectiveness or cost-effectiveness claim; it provides descriptive and associational evidence that can inform, but not substitute for, policy evaluation.
 
-Secondly, for researchers, the use of general modelling framework will aid in the modelling workflow. The agent-based model can be treated as a singular building block of an analytic pipeline. This will aid the researchers in generating a more flexible model by incorporating the general modelling framework.
+### Benefits for the Scientific Community
 
-### Appeals to the General Audiences
-
-
-Thirdly, the general audiences will gain benefits from the knowledge mining process. Generally, this research will highlight effective countermeasures against psychological stressors and psychological disorders. Furthermore, this research will yield an insight regarding improving the resilient state.
+The study contributes a direct comparison of two operationalisations of resilience, a domain-specific treatment of stressor exposure, and a joint examination of depression, anxiety, and burnout. It also extends Indonesian burnout research beyond healthcare workers to a general working-age population, and it documents a descriptive phenomenological approach to the lived experience of stress and resilience.
 
 ::: {.content-hidden unless-profile="web"}
 
