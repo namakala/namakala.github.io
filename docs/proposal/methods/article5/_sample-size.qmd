@@ -80,7 +80,7 @@ f^2 &= \frac{R^2}{1-R^2} \notag \\
 
 #### Sample Size for Moderation Analysis
 
-For hypothesis 3-5, the moderation effect is typically represented as an interaction term in regression. According to @aiken1991multiple, effect sizes for interactions are often small with $f^2 \approx 0.02$. The calculation follows \ref{eq-sample5}, but $k$ includes the main effects plus the interaction term and $f^2$ is based on the incremental $R^2$ from adding the interaction term.
+For hypothesis 3, the moderation effect is typically represented as an interaction term in regression. According to @aiken1991multiple, effect sizes for interactions are often small with $f^2 \approx 0.02$. The calculation follows \ref{eq-sample5}, but $k$ includes the main effects plus the interaction term and $f^2$ is based on the incremental $R^2$ from adding the interaction term.
 
 \begin{align}
 \text{For } f^2 = 0.01, k \approx 8-10: \quad n &\approx 794 \notag \\
@@ -108,7 +108,7 @@ Rationale for conducting a prevalence ratio analysis was based on established ev
 |                                           | $r=0.25$                    | 129 |
 | Hypothesis 2: Regression main effect      | $f^2=0.02,\;k\approx6{-}8$  | ~400 |
 |                                           | $f^2=0.05,\;k\approx6{-}8$  | ~165 |
-| Hypotheses 3-5: Interaction (moderation)  | $f^2=0.01,\;k\approx8{-}10$ | ~794 |
+| Hypothesis 3: Interaction (moderation)    | $f^2=0.01,\;k\approx8{-}10$ | ~794 |
 |                                           | $f^2=0.02,\;k\approx8{-}10$ | ~402 |
 | Prevalence: Depression (p=0.034)          | $E=0.03$                    | 141 |
 |                                           | $E=0.02$                    | 316 |
