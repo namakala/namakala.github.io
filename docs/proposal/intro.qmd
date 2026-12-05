@@ -9,14 +9,6 @@ citation:
 
 ## Background
 
-Negative emotions and adversities are common in daily life, yet some people tend to cope better than others. The capacity to adapt and bounce back from adverse experiences is termed resilience, for which there is no universally agreed definition. @vella2019theoretical frames resilience as a process involving both the occurrence of adversity and the mitigation of its effects to produce positive outcomes. From a process perspective, it is useful to distinguish resilience as a trait from resilience as a state. Trait resilience is a stable psychological characteristic, while state resilience is an adaptive response that varies with context and time. An alternative, outcome-based perspective, views resilience as the achievement of positive adaptation in the face of risk. This proposal begins by defining the boundary of adversity and positive outcomes, conceptualizing resilience, outlining how resilience will be measured, to identifying key research issues relevant to its role as a moderator in the relationship between stress and mental health.
-
-## Key Issues
-
-Resilience refers to the dynamic capacity of individuals to adapt and recover in the face of adversity, shaped by interacting biological, physiological, social, and ecological factors [@ungar2020resilience]. It encompasses promotive and protective processes such as secure attachment, positive emotion, and a sense of purpose [@rutten2013resilience]. Resilience is supported by mechanisms of homeostatic plasticity and emotional regulation [@vella2019theoretical; @liu2018biological].
-
-Empirical studies consistently demonstrate that higher resilience is associated with lower levels of depression, anxiety, and burnout [@hu2015meta]. Burnout, which shares overlapping features with depression and anxiety, may represent a converging pathway through which stress affects mental health [@meier2022meta; @koutsimani2019relationship]. In acute crises, such as the COVID-19 pandemic, individuals with greater resilience report less distress and better adaptation to abrupt changes [@barzilay2020resilience].
-
 In Indonesia, COVID-19 has exacerbated existing mental health challenges, particularly among lower socioeconomic groups [@tampubolon2021covid]. Even prior to the pandemic, @hanum2022indonesian reported substantial proportions of older adults with stress (46.3%) and depression (31.7%). Given the high prevalence of mental health symptoms, limited service access, and the potential protective role of resilience, this study seeks to address the central question:
 
 ::: {.content-visible when-profile="proposal"}
@@ -89,6 +81,20 @@ investigation:
 1. Evaluate the output parameters through a large-scale survey
 
 :::
+
+## Scope
+
+This research is bounded by population, measurement, design, and analysis. The population is working-age adults aged 18 to 64 years who reside in Jakarta, West Java, or East Java and who can be reached through the internet; within this group, the survey enrols those who are employed or actively seeking work. The qualitative phase extends the population to lay adults from the same three provinces, interviewed about their lived experience of stress and resilience, and to key informants in mental health policy and practice.
+
+Measurement is confined to self-reported instruments, and outcome-based resilience is treated as a derived quantity rather than as an instrument in its own right. The design is a single cross-sectional observation followed by a qualitative phase. The following sit outside the scope of this research: clinical diagnosis; pharmacological treatment and prescription-claims data; cost, cost-effectiveness and budget impact; seasonal or time-series analysis of medicine use; simulation or dynamic modelling of any kind; and inference at the national level.
+
+## Novelty
+
+The first contribution is methodological. Resilience is treated as a measurable state rather than as a disposition, and the two operationalisations are placed side by side so that their convergence and divergence can be examined directly rather than assumed.
+
+The second contribution concerns measurement of exposure. Two stressor families are measured separately, which allows moderation by resilience to be tested per domain instead of only against a single pooled stress score.
+
+The third contribution concerns outcomes. Depression, anxiety and burnout are modelled as related but non-interchangeable outcomes, extending earlier Indonesian burnout work beyond healthcare workers to a general working-age population.
 
 ## Appeals
 
