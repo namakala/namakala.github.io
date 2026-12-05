@@ -68,49 +68,41 @@ The quantitative approach was designed to quantify the levels of stress, depress
 
 ## Qualitative Approach
 
-The qualitative component aimed to capture how individuals conceptualize resilience and identify the strategies they use to maintain or strengthen it. The inclusion of both professional and lay perspectives was intended to provide a broader understanding of resilience across different social and occupational contexts. By emphasizing participants’ subjective experiences, the qualitative approach complements the quantitative analysis, offering deeper insight into the processes through which resilience interacts with stress and mental health outcomes.
+The qualitative component was designed to explore how individuals experience, interpret, and manage stress and resilience in everyday life, and to contextualize the quantitative findings. It followed the quantitative survey within an explanatory sequential mixed-methods framework, so that themes derived from the interviews could explain, rather than merely describe, the patterns observed in the survey.
 
-### Study Design
+## Qualitative Design
 
-The qualitative component of this study employed a phenomenological design within an explanatory sequential mixed-methods framework. Phenomenology was chosen to explore and understand participants’ lived experiences, focusing on how individuals perceive and experience resilience, stress, and mental health outcomes. This design enabled the study to capture the depth and complexity of participants’ subjective experiences, providing insights that complemented and contextualized the preceding quantitative findings.
+The qualitative component employed a descriptive phenomenological design. Descriptive phenomenology was chosen because the study sought to describe the lived experience of stress and resilience as it presents itself to participants, setting aside theoretical preconceptions about how resilience ought to operate. Data were collected through online semi-structured interviews with two strata of participants: lay participants and key informants. All interviews were conducted online, audio-recorded with consent, transcribed verbatim, and analyzed using thematic analysis.
 
-Qualitative data were collected through semi-structured individual interviews with two distinct participant groups. The first group consisted of health practitioners (doctors, psychiatrists, clinical psychologists) and policymakers involved in mental health policy or program implementation. The second group included lay individuals from non-health professional backgrounds, providing broader perspectives on resilience. All interviews were conducted online, audio-recorded, transcribed verbatim, and analyzed using a thematic analysis approach to identify recurrent patterns and themes across participant narratives.
+## Participants
 
-### Location and Time
+The qualitative component involved two strata. The first stratum comprised lay participants drawn from the survey respondents, and the second comprised key informants with professional or institutional responsibility for mental health.
 
-The qualitative component of the study was conducted online, allowing participants to join remotely from various locations. Participants were invited from several academic and governmental institutions in Indonesia, including the University of Indonesia, Padjadjaran University, Airlangga University, the Ministry of Health of the Republic of Indonesia, and the Ministry of Manpower of the Republic of Indonesia. Data collection took place over a two-month period, from January to February 2025.
+### Lay Participants
 
-### Population and Sample
+Lay participants were adults who were currently employed, able to communicate in Indonesian, and had access to an online platform for the interview. They were drawn from survey respondents who consented to be contacted for a follow-up interview, so that their qualitative accounts could be linked to their own quantitative responses. Respondents who had previously taken part in similar qualitative studies on stress, mental health, or resilience were excluded.
 
-#### Research Population
+### Key Informants
 
-The study targeted two distinct populations. The first population consisted of health practitioners and policymakers involved in mental health policy, program implementation, or clinical practice in Indonesia. The second population comprised lay individuals with relevant experience in coping with stress and mental health challenges.
+Key informants were individuals with professional experience in mental health practice or with a mandate for mental health policy and program implementation in Indonesia. They included representatives of professional associations and government institutions, namely the Indonesian Doctor Association (*Ikatan Dokter Indonesia*/IDI), the Indonesian Psychological Association (*Himpunan Psikologi Indonesia*/HIMPSI), the Indonesian Psychiatric Association (*Perhimpunan Dokter Spesialis Kesehatan Jiwa Indonesia*/PDSKJI), and the Directorate General of Public Health of the Ministry of Health of the Republic of Indonesia.
 
-#### Research Sample
+## Sampling and Recruitment
 
-A total of approximately twelve individual interviews were planned, with six participants from each population group. Participants were recruited via institutional channels and email invitations. This approach allowed for in-depth exploration of participants’ perspectives while providing flexibility and privacy for discussing sensitive topics.
+Lay participants were selected by purposive maximum-variation sampling from survey respondents who consented to follow-up. Variation was sought across age, sex, employment sector, and level of psychological distress, so that the interviews would capture a broad range of experiences rather than a homogeneous account. The study targeted 8 lay participants, with recruitment continuing until the target was met and no substantially new codes emerged from successive interviews.
 
-#### Inclusion and Exclusion Criteria
+Key informants were recruited through institutional channels and email invitations. The study targeted 4 key informants, one from each institution named above, selected for their direct involvement in mental health practice, policy, or program implementation. This approach allowed in-depth exploration of participants’ perspectives while providing flexibility and privacy for discussing sensitive topics.
 
-##### Inclusion Criteria
+## Data Collection
 
-For health practitioners and policymakers, participants were required to have professional experience related to mental health practice or policy. For lay individuals, participants were required to be over 25 years of age and currently employed. All participants were required to be able to communicate in Indonesian and have access to an online platform for participation.
-
-##### Exclusion Criteria
-
-Participants were excluded if they were unable to attend the online interviews or had previously participated in similar qualitative studies on stress, mental health, or resilience.
-
-### Data Collection
-
-Data were collected through semi-structured individual interviews, each lasting approximately one hour. To facilitate discussion, a set of guiding questions was prepared, aimed at eliciting participants’ experiences, perceptions of resilience, and strategies for coping with stress and mental health challenges. In the interviews with healthcare practitioners and policymakers, additional questions specifically addressed the detection, management, and policy-related handling of stress and mental health issues within professional or institutional settings.
+Data were collected through semi-structured individual interviews, each lasting approximately one hour. To facilitate discussion, a set of guiding questions was prepared, aimed at eliciting participants’ experiences, perceptions of resilience, and strategies for coping with stress and mental health challenges. In the interviews with key informants, additional questions specifically addressed the detection, management, and policy-related handling of stress and mental health issues within professional or institutional settings.
 
 The interviews were conducted in a conversational manner, allowing participants to share their experiences freely while following the guiding questions. Audio recordings were made with participants’ consent and transcribed verbatim to ensure accurate data capture for subsequent thematic analysis. Probes and follow-up questions were used as needed to encourage elaboration or clarification, enhancing the depth and richness of the data.
 
 To enhance methodological rigor, guiding questions were pilot-tested prior to data collection to ensure clarity, relevance, and appropriateness for each participant group. The online interview format was chosen to provide flexibility, reduce logistical barriers, and create a more comfortable environment for participants to discuss potentially sensitive experiences.
 
-### Guiding Questions for Interviews
+## Guiding Questions
 
-#### Health Practitioners and Policymakers
+### Key Informants
 
 1. How do you operationalize, identify, or detect signs of stress and mental health challenges among individuals in your professional context?
 2. What strategies or interventions are typically implemented to manage stress and promote mental health?
@@ -119,7 +111,7 @@ To enhance methodological rigor, guiding questions were pilot-tested prior to da
 5. In your experience, what are the main barriers or challenges in promoting mental health and resilience at an individual or organizational level?
 6. Are there policy or institutional measures that you think could better support resilience and mental health outcomes?
 
-#### Lay Individuals (Non-Health Professionals)
+### Lay Participants
 
 1. How would you describe your understanding of resilience in everyday life?
 2. What strategies do you personally use to cope with stress or maintain mental health?
@@ -128,7 +120,7 @@ To enhance methodological rigor, guiding questions were pilot-tested prior to da
 5. What challenges or barriers do you face in managing stress or maintaining mental well-being?
 6. Are there resources, programs, or practices that you think could better support resilience in your community or workplace?
 
-### Data Processing
+## Data Processing and Analysis
 
 Following data collection, all interview recordings were transcribed verbatim in Indonesian to ensure accurate capture of participants’ responses. Transcripts were reviewed and cleaned to remove any identifiable information, maintaining participant confidentiality. Each transcript was assigned a unique code to facilitate data management and ensure anonymity during analysis.
 
@@ -136,15 +128,13 @@ The transcribed data were then imported into qualitative data analysis software 
 
 To enhance trustworthiness, coding and theme development were independently reviewed by at least two researchers, with discrepancies resolved through discussion to reach consensus. Memos were written throughout the process to document analytical decisions and reflections, supporting transparency and rigor in the interpretation of the data.
 
-### Data Analysis
-
-Data from the semi-structured interviews were analyzed using a thematic analysis approach consistent with phenomenological methodology. The analysis aimed to identify and interpret patterns and themes that reflect participants’ lived experiences of resilience, stress, and mental health. 
-
 The analysis proceeded in several stages. First, all transcripts were read repeatedly to achieve familiarity with the data and to gain an overall understanding of participants’ experiences. Second, open coding was applied to meaningful segments of text, capturing concepts and insights relevant to the research objectives. Third, codes were reviewed and organized into categories, and higher-order themes were developed by comparing codes within and across participant groups. 
 
 Throughout the analysis, constant comparison was used to refine codes and themes, ensuring that they accurately represented the data. Analytical memos were maintained to document decisions, reflections, and emerging interpretations. To enhance credibility, at least two researchers independently coded a subset of transcripts and discussed discrepancies until consensus was reached. The final thematic framework was then applied to all transcripts to ensure consistency and comprehensive representation of participants’ perspectives. 
 
-Findings from the qualitative analysis were intended to complement and contextualize the quantitative results, providing deeper insight into how resilience interacts with stress and mental health outcomes across different social and occupational contexts.
+## Integration with the Quantitative Findings
+
+The qualitative themes were mapped onto the corresponding quantitative measures so that the two strands could be interpreted jointly. Narratives about coping strategies, stressors, and support systems were related to individual resilience scores, while descriptions of emotional and occupational strain were linked to measured levels of depression, anxiety, and burnout. This comparison allows for the identification of convergent and divergent evidence, highlighting where lived experience supports, nuances, or challenges the quantitative findings. Integrating the two strands in this way strengthens the credibility of the study’s conclusions and offers a richer understanding of resilience across both lay and professional populations.
 
 ## Integration Remarks
 
