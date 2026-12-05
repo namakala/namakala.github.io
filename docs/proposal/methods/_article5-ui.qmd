@@ -68,11 +68,11 @@ The quantitative approach was designed to quantify the levels of stress, depress
 
 ## Qualitative Approach
 
-The qualitative component was designed to explore how individuals experience, interpret, and manage stress and resilience in everyday life, and to contextualize the quantitative findings. It followed the quantitative survey within an explanatory sequential mixed-methods framework, so that themes derived from the interviews could explain, rather than merely describe, the patterns observed in the survey.
+The qualitative component is designed to explore how individuals experience, interpret, and manage stress and resilience in everyday life, and to contextualize the quantitative findings. It is planned within an explanatory sequential mixed-methods framework, so that themes derived from the interviews can explain, rather than merely describe, the patterns observed in the survey.
 
 ## Qualitative Design
 
-The qualitative component employed a descriptive phenomenological design. Descriptive phenomenology was chosen because the study sought to describe the lived experience of stress and resilience as it presents itself to participants, setting aside theoretical preconceptions about how resilience ought to operate. Data were collected through online semi-structured interviews with two strata of participants: lay participants and key informants. All interviews were conducted online, audio-recorded with consent, transcribed verbatim, and analyzed using thematic analysis.
+The qualitative component will employ a descriptive phenomenological design. Descriptive phenomenology is chosen because the study seeks to describe the lived experience of stress and resilience as it presents itself to participants, setting aside theoretical preconceptions about how resilience ought to operate. Data will be collected through online semi-structured interviews with two strata of participants: lay participants and key informants. The online interviews are planned for March to May 2027. This overlap with the February to April 2027 survey period is intentional, so that the first wave of survey responses is available for sequential integration with the qualitative findings. All interviews will be conducted online, audio-recorded with consent, transcribed verbatim, and analyzed using thematic analysis.
 
 ## Participants
 
@@ -94,9 +94,9 @@ Key informants were recruited through institutional channels and email invitatio
 
 ## Data Collection
 
-Data were collected through semi-structured individual interviews, each lasting approximately one hour. To facilitate discussion, a set of guiding questions was prepared, aimed at eliciting participants’ experiences, perceptions of resilience, and strategies for coping with stress and mental health challenges. In the interviews with key informants, additional questions specifically addressed the detection, management, and policy-related handling of stress and mental health issues within professional or institutional settings.
+Data will be collected through semi-structured individual interviews, each lasting approximately one hour, planned for March to May 2027. To facilitate discussion, a set of guiding questions was prepared, aimed at eliciting participants’ experiences, perceptions of resilience, and strategies for coping with stress and mental health challenges. In the interviews with key informants, additional questions specifically addressed the detection, management, and policy-related handling of stress and mental health issues within professional or institutional settings.
 
-The interviews were conducted in a conversational manner, allowing participants to share their experiences freely while following the guiding questions. Audio recordings were made with participants’ consent and transcribed verbatim to ensure accurate data capture for subsequent thematic analysis. Probes and follow-up questions were used as needed to encourage elaboration or clarification, enhancing the depth and richness of the data.
+The interviews will be conducted in a conversational manner, allowing participants to share their experiences freely while following the guiding questions. Audio recordings will be made with participants’ consent and transcribed verbatim to ensure accurate data capture for subsequent thematic analysis. Probes and follow-up questions were used as needed to encourage elaboration or clarification, enhancing the depth and richness of the data.
 
 To enhance methodological rigor, guiding questions were pilot-tested prior to data collection to ensure clarity, relevance, and appropriateness for each participant group. The online interview format was chosen to provide flexibility, reduce logistical barriers, and create a more comfortable environment for participants to discuss potentially sensitive experiences.
 
