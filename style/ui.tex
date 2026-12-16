@@ -12,47 +12,88 @@ $doc-class.tex()$
 
 %% UI FORMAT
 
-% No indentation and set spaces between paragraph
-\setlength{\parindent}{0cm}
-\setlength{\parskip}{1em}
+% First-line indent on every paragraph, also the first one after a heading,
+% and no extra space between paragraphs. Change the two lengths here; the
+% template no longer reads `indent` from the YAML.
+\usepackage{indentfirst}
+\setlength{\parindent}{1.27cm}
+\setlength{\parskip}{0pt}
 
-% Change geometry
+% Change geometry (paper size comes from `papersize` in the YAML)
 \usepackage[margin=1in]{geometry}
 
-% Set font
-\fontfamily{ptm}\fontsize{12}{14}\selectfont
+% Fonts are set from the YAML (`fontsize`, `mainfont`, `mathfont`). XeLaTeX has
+% no `ptm` family, so \fontfamily{ptm} silently falls back to Latin Modern.
 
 % Float placement for figure
 \usepackage{float}
 \floatplacement{figure}{H}
 
 % Configure chapter
-\usepackage{titlesec}
+\usepackage[indentafter]{titlesec}
 \titleformat{\chapter}[display]
-{\center\fontfamily{ptm}\fontsize{12}{14}\selectfont\bfseries}
-{CHAPTER \ \thechapter}{1em}{}
+{\centering\normalfont\normalsize\bfseries}
+{\MakeUppercase{\chaptertitlename}\ \thechapter}{1em}{\MakeUppercase}
 \titlespacing{\chapter}{0em}{-2.5em}{2em}
 
 % Configure section
 \titleformat{\section}
-{\fontfamily{ptm}\fontsize{12}{14}\selectfont\bfseries}
+{\normalfont\normalsize\bfseries}
 {\thetitle}{1em}{}
 
 % Configure subtitle
 \titleformat{\subsection}
-{\fontfamily{ptm}\fontsize{12}{14}\selectfont\bfseries}
+{\normalfont\normalsize\bfseries}
 {\thetitle}{1em}{}
 
 % Page numbering on first few pages
 \pagenumbering{roman}
 
-% Use footer
+% Page number in the top-right corner, also on chapter-opening pages
 \usepackage{fancyhdr}
+\setlength{\headheight}{15pt}
 \pagestyle{fancy}
 \fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
-$if(version)$\lfoot{version $version.no$, date $version.date$}$endif$
-\cfoot{\thepage}
+\fancyhead[R]{\thepage}
+$if(version)$\fancyfoot[L]{version $version.no$, date $version.date$}$endif$
+\fancypagestyle{plain}{%
+  \fancyhf{}%
+  \renewcommand{\headrulewidth}{0pt}%
+  \fancyhead[R]{\thepage}%
+}
+
+% Captions read "Figure 2.1. Title" and "Table 2.1. Title"
+\usepackage{caption}
+\captionsetup{labelsep=period}
+
+% Contents entries: "CHAPTER 1 INTRODUCTION ..... 1"; the lists of tables and
+% figures carry the "Table 2.1." / "Figure 2.1." label
+\usepackage{titletoc}
+\titlecontents{chapter}[0pt]{\addvspace{1em}\bfseries}
+  {\MakeUppercase{\chaptername}\ \thecontentslabel\quad\MakeUppercase}
+  {\MakeUppercase}
+  {\titlerule*[0.6pc]{.}\contentspage}
+\titlecontents{table}[0pt]{}
+  {\tablename\ \thecontentslabel.\enspace}{}
+  {\titlerule*[0.6pc]{.}\contentspage}
+\titlecontents{figure}[0pt]{}
+  {\figurename\ \thecontentslabel.\enspace}{}
+  {\titlerule*[0.6pc]{.}\contentspage}
+
+% Quarto repeats a table's caption on every page the table runs onto, and each
+% repeat adds a line to the list of tables. Keep only the first line per table.
+\makeatletter
+\newcommand{\UIuniquecontents}{%
+  \let\ui@contentsline\contentsline
+  \def\ui@lastanchor{}%
+  \renewcommand{\contentsline}[4]{%
+    \def\ui@anchor{##4}%
+    \ifx\ui@anchor\ui@lastanchor\else
+      \ui@contentsline{##1}{##2}{##3}{##4}%
+    \fi
+    \ifx\ui@anchor\@empty\else\let\ui@lastanchor\ui@anchor\fi}}
+\makeatother
 
 %% END OF UI FORMAT
 
@@ -239,19 +280,8 @@ $endif$
   \usepackage[$for(microtypeoptions)$$microtypeoptions$$sep$,$endfor$]{microtype}
   \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
 }{}
-$if(indent)$
-$else$
-\makeatletter
-\@ifundefined{KOMAClassName}{% if non-KOMA class
-  \IfFileExists{parskip.sty}{%
-    \usepackage{parskip}
-  }{% else
-    \setlength{\parindent}{0pt}
-    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
-}{% if KOMA class
-  \KOMAoptions{parskip=half}}
-\makeatother
-$endif$
+% Pandoc's `indent` switch (which loads parskip and zeroes \parindent) is left
+% out on purpose: paragraph indent and spacing are set in the UI FORMAT block.
 $if(verbatim-in-note)$
 \usepackage{fancyvrb}
 $endif$
@@ -462,15 +492,34 @@ $else$
 $endif$
 \end{center}
 \end{titlepage}
+% The title page counts as page i, so the contents start at ii
+\setcounter{page}{2}
 
 %% END OF UI TITLE PAGE
 
-$before-body.tex()$
+% Quarto's before-body partial is left out on purpose: it calls \maketitle,
+% which would add a second title page.
 $for(include-before)$
 $include-before$
 $endfor$
 
-$toc.tex()$
+%% UI FRONT MATTER: contents, then tables, then figures, each listed in the contents
+$if(toc)$
+\setcounter{tocdepth}{$toc-depth$}
+\clearpage\phantomsection
+\addcontentsline{toc}{chapter}{\contentsname}
+\tableofcontents
+$endif$
+$if(lot)$
+\clearpage\phantomsection
+\addcontentsline{toc}{chapter}{\listtablename}
+{\UIuniquecontents\listoftables}
+$endif$
+$if(lof)$
+\clearpage\phantomsection
+\addcontentsline{toc}{chapter}{\listfigurename}
+\listoffigures
+$endif$
 $if(linestretch)$
 \setstretch{$linestretch$}
 $endif$

@@ -27,9 +27,22 @@ book:
 format:
   pdf:
     toc: true
+    toc-depth: 4
     lot: true
     lof: true
+    papersize: a4
+    fontsize: 12pt
+    mainfont: texgyretermes
+    mainfontoptions:
+      - Extension=.otf
+      - UprightFont=*-regular
+      - BoldFont=*-bold
+      - ItalicFont=*-italic
+      - BoldItalicFont=*-bolditalic
+    mathfont: texgyretermes-math.otf
     linestretch: 1.5
+    colorlinks: false
+    latex-min-runs: 3
     pdf-engine: xelatex
     template: style/ui.tex
     documentclass: report
@@ -45,6 +58,8 @@ format:
         \usepackage{lscape}
         \newcommand{\blandscape}{\begin{landscape}}
         \newcommand{\elandscape}{\end{landscape}}
+
+csl: style/apa.csl
 
 logo: fig/logo-ui.png
 npm: 2106682703
