@@ -39,9 +39,11 @@ yaml::read_yaml("op-definition.yml") |>
   dplyr::bind_rows() |>
   knitr::kable(format = "latex", booktabs = TRUE, longtable = TRUE) |>
   kableExtra::kable_styling(latex_options = c("repeat_header")) |>
-  kableExtra::column_spec(2, "2.5cm") |>
-  kableExtra::column_spec(3, "5cm") |>
-  kableExtra::column_spec(4, "5cm") |>
+  kableExtra::kable_styling(font_size = 10) |>
+  kableExtra::column_spec(2, "2.2cm") |>
+  kableExtra::column_spec(3, "3.9cm") |>
+  kableExtra::column_spec(4, "3.3cm") |>
+  kableExtra::column_spec(5, "3.6cm") |>
   kableExtra::collapse_rows(1:2, latex_hline = "major", row_group_label_position = "stack")
 
 ```
@@ -73,15 +75,18 @@ question. Variables forming a single construct are grouped into one statement.
 
 ::: {.content-visible when-profile="proposal"}
 
-**HA1.** There is a positive association between outcome-based resilience and
-state resilience.
+**HA1.** Outcome-based resilience is positively correlated with state
+resilience. Outcome-based resilience is the reversed residual of the
+psychological outcomes regressed on stressor exposure, and state resilience is
+the total score of the Resilience Evaluation Scale (RES).
 
-**HA2.** Stressor exposure is positively associated with depression, anxiety,
-and burnout.
+**HA2.** Latent stressor exposure, indicated by the general daily and
+health-related stressor inventories, is positively associated with depression,
+anxiety, and burnout.
 
-**HA3.** State resilience moderates the association between stressor exposure
-and depression, anxiety, and burnout, such that the association is weaker at
-higher levels of state resilience.
+**HA3.** State resilience moderates the association between latent stressor
+exposure and depression, anxiety, and burnout, such that the association is
+weaker at higher levels of state resilience.
 
 :::
 

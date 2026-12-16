@@ -1,5 +1,5 @@
 ```{r tbl-univariate}
-#| tbl-cap: Univariate analysis
+#| tbl-cap: Univariate Analysis
 
 tbl <- tibble::tibble(
   "Research Variable" = c(
@@ -8,14 +8,17 @@ tbl <- tibble::tibble(
     "Female",
     "Married",
     "Worriedness",
+    "General daily stressors",
+    "Health-related stressors",
     "Depression",
     "Anxiety",
     "Burnout",
-    "Resilience"
+    "State resilience (RES)",
+    "Outcome-based resilience"
   ),
   "Measure" = c(
     rep("N (%)", 9),
-    rep("m [sd]; M (IQR)", 5)
+    rep("m [sd]; M (IQR)", 8)
   )
 )
 
@@ -40,16 +43,31 @@ tbl <- tibble::tibble(
     "Female",
     "Married",
     "Worriedness",
-    "Resilience"
+    "State resilience (RES)",
+    "Outcome-based resilience"
   ),
-  "True" = NA,
-  "False" = NA,
+  "Yes" = NA,
+  "No" = NA,
   "Difference" = NA,
   "p" = NA
 )
 
 knitr::kable(tbl, booktabs = TRUE, longtable = TRUE) %>%
-  kableExtra::add_header_above(c(" " = 1, "Psych. Disorder" = 2, " " = 2))
+  kableExtra::add_header_above(c(" " = 1, "Screen-positive" = 2, " " = 2))
+
+```
+
+```{r tbl-correlation}
+#| tbl-cap: Correlation Between Outcome-Based and State Resilience
+
+tbl <- tibble::tibble(
+  "Pair" = "Outcome-based resilience and state resilience (RES)",
+  "r" = NA,
+  "95% CI" = NA,
+  "p" = NA
+)
+
+knitr::kable(tbl, booktabs = TRUE, format = "latex")
 
 ```
 
@@ -61,12 +79,15 @@ tbl <- tibble::tibble(
     "Stressors -> Depression",
     "Stressors -> Anxiety",
     "Stressors -> Burnout",
-    "Resilience ~~ Stressors",
-    "Resilience ~~ Depression",
-    "Resilience ~~ Anxiety",
-    "Resilience ~~ Burnout",
-    "Health stressors =~ Stressors",
-    "General stressors =~ Stressors"
+    "Resilience -> Depression",
+    "Resilience -> Anxiety",
+    "Resilience -> Burnout",
+    "Stressors x Resilience -> Depression",
+    "Stressors x Resilience -> Anxiety",
+    "Stressors x Resilience -> Burnout",
+    "Resilience <-> Stressors",
+    "Stressors =~ General stressors",
+    "Stressors =~ Health stressors"
   ),
   "Non-norm. coef." = NA,
   "Norm. coef." = NA,
@@ -75,6 +96,6 @@ tbl <- tibble::tibble(
   "p" = NA
 )
 
-knitr::kable(tbl, booktabs = TRUE, longtable = TRUE)
+knitr::kable(tbl, booktabs = TRUE, format = "latex")
 
 ```
