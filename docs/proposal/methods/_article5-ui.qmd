@@ -1,98 +1,90 @@
-## Research Approach
+## Study Design
 
 This study employed a mixed-methods design that combined quantitative and qualitative approaches to provide a comprehensive understanding of stress, resilience, and mental health outcomes. The quantitative component aimed to evaluate these constructs through an online survey, which enabled efficient cross-sectional data collection from a broad participant pool. However, the use of a non-random sampling strategy inherent in internet-based surveys limits the generalizability and interpretability of the findings. To address this limitation and capture the complexity of participants’ experiences, a qualitative component was incorporated. The qualitative approach was designed to explore in depth how stress, mental health outcomes, and resilience are interrelated, thereby enriching and contextualizing the quantitative results.
 
-## Quantitative Approach
-
-The quantitative approach was designed to quantify the levels of stress, depression, anxiety, and burnout in the study population before determining outcome-oriented resilience. Measuring these variables allows for a systematic examination of how stress-related mental health outcomes interact with resilience as a moderating factor. Although resilience has been conceptualized as a dynamic capacity shaped by biological, psychological, and social mechanisms, empirical evidence linking measured (state) resilience and outcome-oriented resilience remains limited, particularly in Indonesia. Prior studies have documented the high prevalence of stress and depressive symptoms among Indonesian adults but have rarely investigated the statistical association between resilience and mental health outcomes. This quantitative design thus provides essential baseline evidence for understanding the buffering role of resilience against stress-induced psychological distress. The results from this component also serve as the empirical foundation for subsequent qualitative exploration of the interconnections among stress, resilience, and mental health.
-
-### Study Design
+The quantitative approach was designed to quantify the levels of stress, depression, anxiety, and burnout in the study population before determining outcome-based resilience. Measuring these variables allows for a systematic examination of how stress-related mental health outcomes interact with resilience as a moderating factor. Although resilience has been conceptualized as a dynamic capacity shaped by biological, psychological, and social mechanisms, empirical evidence linking measured (state) resilience and outcome-based resilience remains limited, particularly in Indonesia. Prior studies have documented the high prevalence of stress and depressive symptoms among Indonesian adults but have rarely investigated the statistical association between resilience and mental health outcomes. This quantitative design thus provides essential baseline evidence for understanding the buffering role of resilience against stress-induced psychological distress. The results from this component also serve as the empirical foundation for subsequent qualitative exploration of the interconnections among stress, resilience, and mental health.
 
 {{< include methods/article5/_study-design.qmd >}}
 
-### Location and Time
+## Location and Time
 
 {{< include methods/article5/_location-time.qmd >}}
 
-### Population and Sample
+## Population and Sample
 
-#### Research Population
+### Research Population
 
 {{< include methods/article5/_research-population.qmd >}}
 
-#### Research Sample
+### Research Sample
 
 {{< include methods/article5/_research-sample.qmd >}}
 
-#### Inclusion and Exclusion Criteria
+### Inclusion and Exclusion Criteria
 
-##### Inclusion Criteria
+#### Inclusion Criteria
 
 {{< include methods/article5/_inclusion.qmd >}}
 
-##### Exclusion Criteria
+#### Exclusion Criteria
 
 {{< include methods/article5/_exclusion.qmd >}}
 
-### Sample Size
+## Sample Size
 
 {{< include methods/article5/_sample-size.qmd >}}
 
-### Data Collection
+## Data Collection
 
 {{< include methods/article5/_data-collection.qmd >}}
 
-### Data Processing {#sec-dt-process}
+## Data Processing {#sec-dt-process}
 
 {{< include methods/article5/_data-processing.qmd >}}
 
-### Data Analysis
+## Data Analysis
 
 {{< include methods/article5/_data-analysis.qmd >}}
 
-#### Univariate Data Analysis
+### Univariate Data Analysis
 
 {{< include methods/article5/_univariate.qmd >}}
 
-#### Bivariate Data Analysis
+### Bivariate Data Analysis
 
 {{< include methods/article5/_bivariate.qmd >}}
 
-#### Multivariable Data Analysis
+### Multivariable Data Analysis
 
 {{< include methods/article5/_multivariable.qmd >}}
 
-#### Dummy Table {-}
-
-{{< include methods/article5/_dummy-table.qmd >}}
-
-## Qualitative Approach
+## Qualitative Component
 
 The qualitative component is designed to explore how individuals experience, interpret, and manage stress and resilience in everyday life, and to contextualize the quantitative findings. It is planned within an explanatory sequential mixed-methods framework, so that themes derived from the interviews can explain, rather than merely describe, the patterns observed in the survey.
 
-## Qualitative Design
+### Qualitative Design
 
 The qualitative component will employ a descriptive phenomenological design. Descriptive phenomenology is chosen because the study seeks to describe the lived experience of stress and resilience as it presents itself to participants, setting aside theoretical preconceptions about how resilience ought to operate. Data will be collected through online semi-structured interviews with two strata of participants: lay participants and key informants. The online interviews are planned for March to May 2027. This overlap with the February to April 2027 survey period is intentional, so that the first wave of survey responses is available for sequential integration with the qualitative findings. All interviews will be conducted online, audio-recorded with consent, transcribed verbatim, and analyzed using thematic analysis.
 
-## Participants
+### Participants
 
 The qualitative component involved two strata. The first stratum comprised lay participants drawn from the survey respondents, and the second comprised key informants with professional or institutional responsibility for mental health.
 
-### Lay Participants
+#### Lay Participants
 
 Lay participants were adults who were currently employed, able to communicate in Indonesian, and had access to an online platform for the interview. They were drawn from survey respondents who consented to be contacted for a follow-up interview, so that their qualitative accounts could be linked to their own quantitative responses. Respondents who had previously taken part in similar qualitative studies on stress, mental health, or resilience were excluded.
 
-### Key Informants
+#### Key Informants
 
 Key informants were individuals with professional experience in mental health practice or with a mandate for mental health policy and program implementation in Indonesia. They included representatives of professional associations and government institutions, namely the Indonesian Doctor Association (*Ikatan Dokter Indonesia*/IDI), the Indonesian Psychological Association (*Himpunan Psikologi Indonesia*/HIMPSI), the Indonesian Psychiatric Association (*Perhimpunan Dokter Spesialis Kesehatan Jiwa Indonesia*/PDSKJI), and the Directorate General of Public Health of the Ministry of Health of the Republic of Indonesia.
 
-## Sampling and Recruitment
+### Sampling and Recruitment
 
 Lay participants were selected by purposive maximum-variation sampling from survey respondents who consented to follow-up. Variation was sought across age, sex, employment sector, and level of psychological distress, so that the interviews would capture a broad range of experiences rather than a homogeneous account. The study targeted 8 lay participants, with recruitment continuing until the target was met and no substantially new codes emerged from successive interviews.
 
 Key informants were recruited through institutional channels and email invitations. The study targeted 4 key informants, one from each institution named above, selected for their direct involvement in mental health practice, policy, or program implementation. This approach allowed in-depth exploration of participants’ perspectives while providing flexibility and privacy for discussing sensitive topics.
 
-## Data Collection
+### Data Collection
 
 Data will be collected through semi-structured individual interviews, each lasting approximately one hour, planned for March to May 2027. To facilitate discussion, a set of guiding questions was prepared, aimed at eliciting participants’ experiences, perceptions of resilience, and strategies for coping with stress and mental health challenges. In the interviews with key informants, additional questions specifically addressed the detection, management, and policy-related handling of stress and mental health issues within professional or institutional settings.
 
@@ -100,9 +92,9 @@ The interviews will be conducted in a conversational manner, allowing participan
 
 To enhance methodological rigor, guiding questions were pilot-tested prior to data collection to ensure clarity, relevance, and appropriateness for each participant group. The online interview format was chosen to provide flexibility, reduce logistical barriers, and create a more comfortable environment for participants to discuss potentially sensitive experiences.
 
-## Guiding Questions
+### Guiding Questions
 
-### Key Informants
+#### Key Informants
 
 1. How do you operationalize, identify, or detect signs of stress and mental health challenges among individuals in your professional context?
 2. What strategies or interventions are typically implemented to manage stress and promote mental health?
@@ -111,7 +103,7 @@ To enhance methodological rigor, guiding questions were pilot-tested prior to da
 5. In your experience, what are the main barriers or challenges in promoting mental health and resilience at an individual or organizational level?
 6. Are there policy or institutional measures that you think could better support resilience and mental health outcomes?
 
-### Lay Participants
+#### Lay Participants
 
 1. How would you describe your understanding of resilience in everyday life?
 2. What strategies do you personally use to cope with stress or maintain mental health?
@@ -120,7 +112,7 @@ To enhance methodological rigor, guiding questions were pilot-tested prior to da
 5. What challenges or barriers do you face in managing stress or maintaining mental well-being?
 6. Are there resources, programs, or practices that you think could better support resilience in your community or workplace?
 
-## Data Processing and Analysis
+### Data Processing and Analysis
 
 Following data collection, all interview recordings were transcribed verbatim in Indonesian to ensure accurate capture of participants’ responses. Transcripts were reviewed and cleaned to remove any identifiable information, maintaining participant confidentiality. Each transcript was assigned a unique code to facilitate data management and ensure anonymity during analysis.
 
@@ -132,15 +124,13 @@ The analysis proceeded in several stages. First, all transcripts were read repea
 
 Throughout the analysis, constant comparison was used to refine codes and themes, ensuring that they accurately represented the data. Analytical memos were maintained to document decisions, reflections, and emerging interpretations. To enhance credibility, at least two researchers independently coded a subset of transcripts and discussed discrepancies until consensus was reached. The final thematic framework was then applied to all transcripts to ensure consistency and comprehensive representation of participants’ perspectives. 
 
-## Integration with the Quantitative Findings
+## Integration of Quantitative and Qualitative Findings
 
 The qualitative themes were mapped onto the corresponding quantitative measures so that the two strands could be interpreted jointly. Narratives about coping strategies, stressors, and support systems were related to individual resilience scores, while descriptions of emotional and occupational strain were linked to measured levels of depression, anxiety, and burnout. This comparison allows for the identification of convergent and divergent evidence, highlighting where lived experience supports, nuances, or challenges the quantitative findings. Integrating the two strands in this way strengthens the credibility of the study’s conclusions and offers a richer understanding of resilience across both lay and professional populations.
 
-## Integration Remarks
-
 ### Rationale for the Mixed-Method Approach
 
-This study employed a mixed-methods approach to provide a comprehensive understanding of resilience, stress, and mental health outcomes. The quantitative component was conducted first, enabling the measurement of key variables such as the prevalence of depression, anxiety, and burnout, as well as resilience using both the residual approach and the Connor-Davidson Resilience Scale (CD-RISC). While these quantitative measures provide valuable information on the extent and distribution of mental health outcomes and resilience, they are inherently limited in capturing the complexity and subjective experience of these constructs.
+This study employed a mixed-methods approach to provide a comprehensive understanding of resilience, stress, and mental health outcomes. The quantitative component was conducted first, enabling the measurement of key variables such as the prevalence of depression, anxiety, and burnout, as well as resilience using both the residual approach and the Resilience Evaluation Scale (RES). While these quantitative measures provide valuable information on the extent and distribution of mental health outcomes and resilience, they are inherently limited in capturing the complexity and subjective experience of these constructs.
 
 The subsequent qualitative component was designed to address these limitations by exploring participants’ lived experiences, perceptions, and strategies related to resilience and mental health. By contextualizing and enriching the quantitative findings, the qualitative study provides insight into what constitutes mental health and resilience from the perspectives of both professionals and lay individuals. This sequential integration allows for a deeper interpretation of quantitative results, ensuring that the study captures both the measurable and experiential dimensions of resilience.
 
@@ -148,7 +138,7 @@ Overall, combining quantitative and qualitative methods strengthens the study’
 
 ### Results Triangulation
 
-To integrate the quantitative and qualitative components, this study employed methodological triangulation, comparing findings from the two approaches to enhance the validity and depth of interpretation. Quantitative results, including the prevalence of depression, anxiety, and burnout, as well as resilience scores derived from the residual approach and the CD-RISC, were first examined independently. Subsequently, qualitative findings from semi-structured interviews were analyzed to contextualize and explain these results, providing insight into why certain patterns or levels were observed across different participant groups.
+To integrate the quantitative and qualitative components, this study employed methodological triangulation, comparing findings from the two approaches to enhance the validity and depth of interpretation. Quantitative results, including the prevalence of depression, anxiety, and burnout, as well as resilience scores derived from the residual approach and the RES, were first examined independently. Subsequently, qualitative findings from semi-structured interviews were analyzed to contextualize and explain these results, providing insight into why certain patterns or levels were observed across different participant groups.
 
 The comparison involved mapping themes from the qualitative analysis to the corresponding quantitative measures. For example, participants’ narratives about coping strategies, stressors, and support systems were related to individual resilience scores, while descriptions of emotional and occupational challenges were linked to measured levels of depression, anxiety, or burnout. This approach allows for the identification of convergent and divergent evidence, highlighting areas where qualitative experiences support, nuance, or challenge the quantitative findings.
 
@@ -161,3 +151,9 @@ Following the triangulation of quantitative and qualitative findings, the study 
 Based on this synthesis, a conceptual framework was formulated to illustrate how resilience may modulate the impact of stress on mental health outcomes. The framework incorporates both measurable indicators from the quantitative component and experiential constructs derived from the qualitative analysis, providing a holistic representation of the interplay between individual, social, and occupational factors in shaping resilience and mental well-being. 
 
 This integrated approach enhances the theoretical contribution of the study by offering a model that explains not only the statistical associations between stress and mental health outcomes but also the underlying mechanisms and subjective experiences that inform these relationships. The framework serves as a foundation for future research and theory development in resilience and mental health, bridging quantitative measurement with qualitative understanding.
+
+\clearpage
+
+## Dummy Table {.unnumbered}
+
+{{< include methods/article5/_dummy-table.qmd >}}
