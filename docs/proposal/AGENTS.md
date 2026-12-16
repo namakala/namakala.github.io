@@ -1,79 +1,55 @@
 # Proposal Agent Guide
 
-This directory contains the research proposal content. It is used by the `proposal`, `web`, `site`, and `intro-essay` profiles.
+This directory holds the research proposal chapters rendered by the `proposal`,
+`web`, `site` and `intro-essay` profiles.
 
-## Chapter Sequence
+## Editing intent
 
-| File | Role | Notes |
-|------|------|-------|
-| `index.qmd` | Listing page / abstract | Profile-conditional: abstract for proposal, listing for others |
-| `intro.qmd` | Introduction | Substantial (~120 lines), background + key issues, Scope, Novelty and Benefits |
-| `litrev.qmd` | Literature review | R code chunks, knitr tables |
-| `research-framework.qmd` | Theoretical framework | R code chunks |
-| `methods.qmd` | Methods (UI variant) | Includes `_article5-ui.qmd` only |
-| `methods-rug.qmd` | Methods (RUG variant) | Includes `_article1-4.qmd` + `_article5-rug.qmd`; not referenced by an active Quarto config |
-| `summary.qmd` | Summary | Short (~7 lines) |
-| `references.qmd` | Bibliography | Uses `#refs` div for Pandoc bibliography |
+- Keep chapter 1 (`intro.qmd`) free of definitional material. Definitions live in
+  the literature review.
+- Prefer one claim per paragraph, cite every empirical claim, and route the
+  evidence through the existing literature review rather than restating it.
+- Check which profile a passage reaches before editing it. Text inside a
+  `content-visible` or `content-hidden` div renders for one profile only.
 
-Note: chapter 1 (`intro.qmd`) no longer carries the definitional material, which now lives in the literature review. It presents the background, Scope, Novelty and Benefits.
+## Chapters
 
-Active profile configs (`_quarto-proposal.yml`, `_quarto-web.yml`, `_quarto-site.yml`) all point at `methods.qmd`. No config in the repository includes `methods-rug.qmd`.
+| File | Role |
+|------|------|
+| `index.qmd` | Abstract for `proposal`, listing page elsewhere |
+| `intro.qmd` | Background, Research Questions, Objectives, Scope, Novelty, Benefits |
+| `litrev.qmd` | Literature review with knitr tables |
+| `research-framework.qmd` | Conceptual framework, operational definition table, hypotheses |
+| `methods.qmd` | Methods, UI variant, included by every active profile |
+| `summary.qmd` | Short closing summary |
+| `references.qmd` | Bibliography via the `#refs` div |
 
+Variable and instrument definitions live in `op-definition.yml` and are rendered
+by `research-framework.qmd`.
 
-## Methods Variants
+## Methods
 
-Two separate methods files exist for different institutional contexts:
+`methods.qmd` includes `methods/_article5-ui.qmd` only, which in turn includes its
+sub-partials from `methods/article5/`. All `methods/*.qmd` files are include
+partials with no YAML frontmatter and no standalone title.
 
-- **`methods.qmd`** — UI version. Slim, includes only `_article5-ui.qmd`. This is the file referenced by the active `proposal`, `web` and `site` profiles.
-- **`methods-rug.qmd`** — RUG version. Full, includes `_article1.qmd` through `_article5-rug.qmd`. Neither this file nor its article partials are referenced by an active Quarto config.
+`methods-rug.qmd` and the partials `_article1.qmd` through `_article4.qmd` plus
+`_article5-rug.qmd` belong to the RUG variant. No active Quarto config references
+them, so nothing they contain is rendered. Do not move content between variants.
 
-Do not mix content between variants. Each includes its own set of partials. The RUG-only article partials are retained for reference but do not feed any rendered profile.
-
-## Methods Partials Hierarchy
-
-```
-methods/
-├── _article1.qmd          # Article 1 methods
-├── _article2.qmd          # Article 2 methods
-├── _article3.qmd          # Article 3 methods
-├── _article4.qmd          # Article 4 methods
-├── _article5.qmd          # Article 5 base (shared)
-├── _article5-ui.qmd       # Article 5 UI-specific
-├── _article5-rug.qmd      # Article 5 RUG-specific
-└── article5/              # Sub-partials for article 5
-    ├── _study-design.qmd
-    ├── _research-population.qmd
-    ├── _research-sample.qmd
-    ├── _sample-size.qmd
-    ├── _inclusion.qmd
-    ├── _exclusion.qmd
-    ├── _location-time.qmd
-    ├── _data-collection.qmd
-    ├── _data-processing.qmd
-    ├── _data-analysis.qmd
-    ├── _univariate.qmd
-    ├── _bivariate.qmd
-    ├── _multivariable.qmd
-    └── _dummy-table.qmd
-```
-
-All `methods/*.qmd` files are partials. They have no YAML frontmatter and no standalone title. Only `_article5-ui.qmd` and the `article5/` sub-partials are pulled in by an active profile; `_article1.qmd` through `_article4.qmd` and `_article5-rug.qmd` belong to the unreferenced RUG variant.
-
-## Profile Behavior
-
-The active Quarto configs reference `methods.qmd` only, so the `proposal` profile includes `methods.qmd`, as do the `web` and `site` profiles. `methods-rug.qmd` and its article partials (`_article1.qmd` through `_article5-rug.qmd`) are not referenced by an active config, so they are not rendered by any profile.
+## Profiles
 
 | Profile | Format | Notes |
 |---------|--------|-------|
-| `proposal` | PDF (xelatex) | Uses `style/ui.tex` template, includes `methods.qmd` |
-| `web` | HTML | Includes `methods.qmd`, adds `# References` block with `#refs` div |
-| `site` | HTML | Rendered as a book part with subchapters, includes `methods.qmd` |
-| `intro-essay` | HTML/PDF | Only uses `intro.qmd` and `references.qmd` |
+| `proposal` | PDF (xelatex) | `style/ui.tex` template |
+| `web` | HTML | adds a `# References` block with the `#refs` div |
+| `site` | HTML | book part with subchapters |
+| `intro-essay` | HTML/PDF | uses `intro.qmd` and `references.qmd` only |
 
 ## Content Rules
 
 - Academic tone, British English throughout.
-- Citations: `@citekey` format, all defined in `ref.bib` (repo root).
-- R code chunks: `echo: false` by default, `freeze: false` override in methods files.
-- Figures: `knitr::include_graphics()` with relative paths to `../../fig/`.
-- The active `methods.qmd` init chunk loads `magrittr`; the unreferenced `methods-rug.qmd` does the same.
+- Citations use `@citekey`, and every key must exist in the root `ref.bib`.
+- Avoid colons and semicolons in prose.
+- R code chunks default to `echo: false`; methods partials set `freeze: false`.
+- Figures use `knitr::include_graphics()` with paths relative to `../../fig/`.
