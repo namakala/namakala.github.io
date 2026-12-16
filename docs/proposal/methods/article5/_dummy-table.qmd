@@ -46,14 +46,14 @@ tbl <- tibble::tibble(
     "State resilience (RES)",
     "Outcome-based resilience"
   ),
-  "True" = NA,
-  "False" = NA,
+  "Yes" = NA,
+  "No" = NA,
   "Difference" = NA,
   "p" = NA
 )
 
 knitr::kable(tbl, booktabs = TRUE, longtable = TRUE) %>%
-  kableExtra::add_header_above(c(" " = 1, "Psych. Disorder" = 2, " " = 2))
+  kableExtra::add_header_above(c(" " = 1, "Screen-positive" = 2, " " = 2))
 
 ```
 

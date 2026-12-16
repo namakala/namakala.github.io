@@ -1,8 +1,8 @@
-A structural equation model tests the second and third hypotheses. Stressor exposure is a latent variable indicated by the general daily stressor inventory and the health-related stressor inventory. Depression, anxiety, and burnout are the dependent variables, and each is regressed on stressor exposure and on state resilience. State resilience is allowed to covary with stressor exposure, as depicted in @fig-multivariable-model. Moderation is tested by adding the interaction between stressor exposure and state resilience to each of the three regressions. A negative interaction coefficient indicates that the association between stressor exposure and the outcome weakens as state resilience rises. The model adjusts for age, sex, marital status, domicile, employment status, and monthly expense. RMSEA, CFI, TLI, SRMR, and R^2^ are reported to evaluate goodness of fit.
+A structural equation model tests the second and third hypotheses. Stressor exposure is a latent variable indicated by the general daily stressor inventory and the health-related stressor inventory. Depression, anxiety, and burnout are the dependent variables, and each is regressed on stressor exposure and on state resilience. State resilience is allowed to covary with stressor exposure, as depicted in @fig-multivariable-model. Moderation is tested by adding the interaction between stressor exposure and state resilience to each of the three regressions. A negative interaction coefficient indicates that the association between stressor exposure and the outcome weakens as state resilience rises. The model adjusts for age, sex, marital status, domicile, and employment status. RMSEA, CFI, TLI, SRMR, and R^2^ are reported to evaluate goodness of fit.
 
 ```{r}
 #| label: fig-multivariable-model
-#| fig.cap: "Simplified representation of the structural equation model with state resilience as a moderator"
+#| fig.cap: "Simplified representation of the structural equation model with state resilience as a moderator. The interaction paths are omitted for clarity."
 #| out.width: "80%"
 #| fig-align: "center"
 

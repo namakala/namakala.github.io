@@ -5,13 +5,11 @@ This survey takes some parts of CIDI and items used in the National Comorbidity 
   1. Sex
   1. Domicile
   1. Marital status
-- Employment and financial status:^[https://www.hcp.med.harvard.edu/ncs/ftpdir/replication/US%20Employment.pdf]
+- Employment status:^[https://www.hcp.med.harvard.edu/ncs/ftpdir/replication/US%20Employment.pdf]
   1. Current employment status
   1. Years spent working
   1. Industrial sector
   1. Job levels in the workplace
-  1. Range of monthly income
-  1. Range of monthly expenses
 - Cause of worries, collected as descriptive covariates only:^[https://www.hcp.med.harvard.edu/ncs/ftpdir/replication/US%20Worries%20and%20Unhappiness.pdf]
   1. Economic and material
   1. Children
@@ -31,6 +29,4 @@ This survey takes some parts of CIDI and items used in the National Comorbidity 
 
 The survey will be conducted online using convenience sampling. The survey link will be advertised to reach the target population in Jakarta, West Java, and East Java. Probability sampling is desirable, but Indonesia has no institutionally accessible internet panel for research, which makes it impractical for an online survey.
 
-Recruitment is steered by soft quotas. The quotas follow the age and sex distribution of the working-age population in the three provinces as published by Statistics Indonesia (*Badan Pusat Statistik*, BPS). Cell counts are reviewed at an interim analysis during data collection, and advertising is redirected towards cells that remain under-filled. Imbalance that remains after data collection is corrected by calibration to the same BPS distribution, as detailed under @sec-dt-process.
-
-Qualitative data will be collected through online semi-structured interviews with lay participants drawn from survey respondents who consent to a follow-up interview. The interviews will explore how respondents experience and manage stress, and how they understand resilience in everyday life. Recruitment will continue until the target of 8 lay participants is met and no substantially new codes emerge from successive interviews, at which point the data are treated as saturated.
+Recruitment is steered by soft quotas. The quotas follow the age and sex distribution of the working-age population in the three provinces as published by Statistics Indonesia (*Badan Pusat Statistik*, BPS) [@bps2023]. Cell counts are reviewed at an interim analysis during data collection, and advertising is redirected towards cells that remain under-filled. Imbalance that remains after data collection is corrected by calibration to the same BPS distribution, as detailed under @sec-dt-process.

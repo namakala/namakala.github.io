@@ -17,7 +17,7 @@
 
 ### Sample Size for Continuous Variables
 
-The required sample for a survey is estimable following various methods. As proposed by @cochran1977sampling, two factors play an important role in determining the sample size, namely the alpha level and the acceptable level or error. @kotrlik2001organizational summarized several ways of calculating the required sample size, where Equations \ref{eq-sample0} and \ref{eq-sample1} give the calculation for a continuous variable.
+The required sample for a survey is estimable following various methods. As proposed by @cochran1977sampling, two factors play an important role in determining the sample size, namely the alpha level and the acceptable level or error. @kotrlik2001organizational summarised several ways of calculating the required sample size, where Equations \ref{eq-sample0} and \ref{eq-sample1} give the calculation for a continuous variable.
 
 \begin{align}
 n_0 &= \frac{t^2 \cdot s^2}{d^2} \label{eq-sample0} \\
@@ -95,4 +95,4 @@ For hypothesis 3, the moderation effect is typically represented as an interacti
 
 : Summary of Minimum Sample Sizes {#tbl-sample-size}
 
-Among the multiple sample size estimations, the largest minimum sample was preferred. To account for non-probability sampling and post-stratification in an online survey, the final sample size was multiplied by a design effect ($DEFF$), commonly assumed between 1.5 and 2 [@lohr2021sampling]. The largest estimate is the 794 respondents needed to detect the interaction in the third hypothesis. Accordingly, the final sample size was set at $794 \times 1.5 = 1,191$ participants. A pilot of 250 respondents will be conducted first [@Cohen2013]. The sample size needed for the second and third hypotheses will then be re-estimated by Monte Carlo power analysis of the structural equation model, using the pilot estimates as population values [@muthen2002].
+Among the multiple sample size estimations, the largest minimum sample is preferred. To account for non-probability sampling and post-stratification in an online survey, the final sample size is multiplied by a design effect ($DEFF$), commonly assumed between 1.5 and 2 [@lohr2021sampling]. The largest estimate is the 794 respondents needed to detect the interaction in the third hypothesis. Accordingly, the final sample size is set at $794 \times 1.5 = 1,191$ participants. A pilot of 250 respondents will be conducted first [@Cohen2013]. The sample size needed for the second and third hypotheses will then be re-estimated by Monte Carlo power analysis of the structural equation model, using the pilot estimates as population values [@muthen2002].

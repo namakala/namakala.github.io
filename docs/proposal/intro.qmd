@@ -78,7 +78,7 @@ The general objectives of this research is as a proof of concept regarding the u
 ### Specific Objectives
 
 
-This research poses three specific objectives, each is focused as a separate
+This research poses three specific objectives, each pursued as a separate
 investigation:
 
 1. To examine the relationship between outcome-based and state resilience in order to assess their convergent and divergent validity.  
