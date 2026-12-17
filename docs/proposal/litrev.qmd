@@ -105,7 +105,7 @@ Fifth, social support is intrinsically linked to social competencies that origin
 
 Resilience, both as a trait and state, contributes to maintaining psychological well-being by reducing or buffering the negative effects from experiencing adversities. @hu2015meta characterised trait resilience as more innate and stable, which supports classifying individuals into resilient and less resilient groups. However, measuring resilience only as a trait risks underestimating its occurrence and variability in the population. For example, @GhaneiGheshlagh2017 reported high heterogeneity across studies that used instruments such as the CD-RISC^[Connor-Davidson Resilience Scale; 25 items], the RSA^[Resilience Scale for Adults; 33 items], and the ERS^[Essential Resilience Scale; 15 items]; this heterogeneity may reflect differences in instruments, study samples, timing of assessment, and contextual factors rather than a single source. Both @GhaneiGheshlagh2017 and Hu et al. [-@hu2015meta] noted that higher resilience is associated with lower depression, anxiety, and negative affect.
 
-This research focuses on state resilience in favour of policy-making and intervention relevance. State resilience is potentially modifiable and therefore a plausible target for programmes intended to reduce the mental health impact of adversity. While trait resilience is valuable for identifying at-risk groups, state resilience offers actionable targets for interventions and mental health policies. Operationally, state resilience will be treated as a time-varying construct and measured with scales that are sensitive to change and validated for the Indonesian context. This is to ensure that the findings can inform strategies to strengthen adaptive responses to stress and adversity.
+This research focuses on state resilience in favour of policy-making and intervention relevance. State resilience is potentially modifiable and therefore a plausible target for programmes intended to reduce the mental health impact of adversity. While trait resilience is valuable for identifying at-risk groups, state resilience offers actionable targets for interventions and mental health policies. Operationally, state resilience will be treated as a time-varying construct and measured with scales that are sensitive to change and validated for the Indonesian context. The Resilience Evaluation Scale (RES) was developed with nine items in English and Dutch [@vandermeer2018]. Its Indonesian validation retained eight items in two factors, namely self-confidence and self-efficacy, after the item on handling many things at once was removed [@primasari2022]. This research administers the eight-item Indonesian version. This is to ensure that the findings can inform strategies to strengthen adaptive responses to stress and adversity.
 
 ## The Scope of Mental Health Burden {#sec-motivation}
 
@@ -301,7 +301,14 @@ The presence of stressors disrupts physiological function to a lower utility sta
   loneliness
 - Death of a loved one
 
-The health-related stressor in @veer2021psycho was particularly narrating distress caused by the COVID-19 pandemic. In brief, these items are comprised of trepidation or perceived burden due to a disease, thus adaptable for a more general research context.
+The health-related stressor in @veer2021psycho was particularly narrating distress caused by the COVID-19 pandemic. In brief, these items are comprised of trepidation or perceived burden due to a disease, thus adaptable for a more general research context. Most of the pandemic-specific items describe lockdown, travel, work, and economic restrictions, which either lose their meaning outside a pandemic or repeat the general stressor items. This research retains the items on risk of illness and on access to care, removes the reference to COVID-19, and asks each item once about the respondent and once about family members, friends, or loved ones. The items on risk of infection and on access to care were asked only about the respondent in @veer2021psycho, so their counterparts about family members, friends, or loved ones are added by the author. Below are the six health-related stressor items:
+
+- Being at increased risk of catching a disease or developing a health problem, for example at work
+- Being at increased risk of a serious illness, for example due to a chronic disease or age
+- Problems with access to healthcare, medication, or sanitation
+- Family members, friends, or loved ones being at increased risk of catching a disease or developing a health problem, for example at work
+- Family members, friends, or loved ones being at increased risk of a serious illness, for example due to a chronic disease or age
+- Family members, friends, or loved ones having problems with access to healthcare, medication, or sanitation
 
 ## Psychological Outcomes \label{psych} {#sec-psych}
 

@@ -21,11 +21,15 @@ This survey takes some parts of CIDI and items used in the National Comorbidity 
   1. Independence
   1. Personal characteristics
   1. Community, national, or world problems
+- General daily stressor inventory (10 items)
+- Health-related stressor inventory (6 items)
 - Perceived Stress Scale (PSS-10, 10 items)
 - Patient Health Questionnaire (PHQ-9, 9 items)
 - Generalized Anxiety Disorder scale (GAD-7, 7 items)
 - Oldenburg Burnout Inventory (OLBI, 16 items)
-- Resilience Evaluation Scale (RES, 9 items)
+- Resilience Evaluation Scale (RES, 8 items)
+
+Industrial sector is recorded with the 21 sections of the Indonesian Standard Industrial Classification (*Klasifikasi Baku Lapangan Usaha Indonesia*, KBLI) 2020 [@bps2020kbli]. At section level, KBLI 2020 is identical to the International Standard Industrial Classification of All Economic Activities (ISIC) Revision 4 [@un2008isic]. The sample can therefore be compared with national labour force statistics and with international statistics that the International Labour Organization reports by economic activity.
 
 The survey will be conducted online using convenience sampling. The survey link will be advertised to reach the target population in Jakarta, West Java, and East Java. Probability sampling is desirable, but Indonesia has no institutionally accessible internet panel for research, which makes it impractical for an online survey.
 
