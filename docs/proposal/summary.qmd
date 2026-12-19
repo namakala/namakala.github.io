@@ -1,9 +1,3 @@
 # Summary
 
-Resilience is a moderator between the causality of stressors and psychological
-outcomes. This research focus on unravelling the adaptive resilience, i.e. a
-*state* of being resilient, as a buffer against negative life events. By
-measuring the residual of a fitted model, resiliency can be dynamically
-measured while normalizing for the linear relationship of stressors and
-psychological outcomes.
-
+This research treats state resilience as a moderator of the association between stressor exposure and psychological outcomes. State resilience is measured with the Resilience Evaluation Scale (RES) and is tested as a buffer against the effect of stressors on depression, anxiety, and burnout. Outcome-based resilience is derived separately as the reversed residual of a model that regresses the psychological outcomes on stressor exposure. Comparing the two shows whether a scale-based measure and a residual-based measure identify the same people as resilient.

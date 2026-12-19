@@ -27,9 +27,22 @@ book:
 format:
   pdf:
     toc: true
+    toc-depth: 4
     lot: true
     lof: true
+    papersize: a4
+    fontsize: 12pt
+    mainfont: texgyretermes
+    mainfontoptions:
+      - Extension=.otf
+      - UprightFont=*-regular
+      - BoldFont=*-bold
+      - ItalicFont=*-italic
+      - BoldItalicFont=*-bolditalic
+    mathfont: texgyretermes-math.otf
     linestretch: 1.5
+    colorlinks: false
+    latex-min-runs: 3
     pdf-engine: xelatex
     template: style/ui.tex
     documentclass: report
@@ -46,14 +59,17 @@ format:
         \newcommand{\blandscape}{\begin{landscape}}
         \newcommand{\elandscape}{\end{landscape}}
 
+csl: style/apa.csl
+
 logo: fig/logo-ui.png
 npm: 2106682703
 program: "Community Epidemiology Doctoral Program"
 faculty: "Public Health Faculty of the University of Indonesia"
-city-date: "Groningen, 14 August 2025"
+city-date: "Depok, 5 December 2026"
 supervisor:
 - "Prof. dr. Mondastri Korib Sudaryo, M.S., D.Sc."
 - "Prof. Talitha Feenstra"
+- "Prof. Dr. dra. Evi Martha, M.Kes."
 version:
-  no: 6
-  date: 14-08-2025
+  no: 9
+  date: 05-12-2026

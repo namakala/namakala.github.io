@@ -33,53 +33,60 @@ knitr::include_graphics("../../fig/resilience-conceptual-framework.drawio.png")
 ## Operational Definition
 
 ```{r tbl-op-def}
+#| tbl-cap: Operational definition of research variables
 
-yaml::read_yaml("op-definition.yml") %>%
-  {Reduce(\(x, y) rbind(x, y), .)} %>%
-  data.frame() %>%
-  tibble::tibble() %>%
-  knitr::kable()
+yaml::read_yaml("op-definition.yml") |>
+  dplyr::bind_rows() |>
+  knitr::kable(format = "latex", booktabs = TRUE, longtable = TRUE) |>
+  kableExtra::kable_styling(latex_options = c("repeat_header")) |>
+  kableExtra::kable_styling(font_size = 10) |>
+  kableExtra::column_spec(2, "2.2cm") |>
+  kableExtra::column_spec(3, "3.9cm") |>
+  kableExtra::column_spec(4, "3.3cm") |>
+  kableExtra::column_spec(5, "3.6cm") |>
+  kableExtra::collapse_rows(1:2, latex_hline = "major", row_group_label_position = "stack")
 
 ```
 
-## Research Hypothesis
+## Research Hypotheses
 
-The proposed research encompasses five main topics of interest, and the
-hypotheses are ordered accordingly. For brevity, this section only enlist the
-alternative hypotheses for each topic of interest.
+Three alternative hypotheses are proposed, each corresponding to a research
+question. Variables forming a single construct are grouped into one statement.
 
 ::: {.content-visible when-profile="rug"}
 
 1. Scoping review on resilience and mental health  
-   *H~1~:* Resilience acts as a moderator of stressors and psychological
+   *H1:* Resilience acts as a moderator of stressors and psychological
    outcomes.
 1. Exploring the trend of medication uses   
-   *H~1~:* There exists a seasonal pattern on the overtime trend of
+   *H1:* There exists a seasonal pattern on the overtime trend of
    psychopharmaca uses.
 1. Exploring the mental health profile before and during the pandemic  
-   *H~1~:* The health perception is nuanced towards the change of environmental
+   *H1:* The health perception is nuanced towards the change of environmental
    stressors and moderated by individual traits.
 1. Cost-effectiveness analysis of policy measures to increase resilience  
-   *H~1~:* Policies acting on institutional entities influence individual
+   *H1:* Policies acting on institutional entities influence individual
    resilience.
 1. Survey on mental resilience, burnout, and depression  
-   *H~1~:* The resilient state is a moderator of stressor and psychological
+   *H1:* The resilient state is a moderator of stressor and psychological
    disorders.
 
 :::
 
 ::: {.content-visible when-profile="proposal"}
 
-1. What is the association between outcome-based resilience, measured via residual approach, and state resilience, measured with CD-RISC?  
-   *H~1~: Outcome-based resilience is positively correlated with the state resilience.*
-1. What is the association between perceived stress and each mental health outcome: depression, anxiety, and burnout?  
-   *H~1~: Perceived stress is linearly associated with each mental health outcome.*
-1. Does state resilience moderate the association between stress and depression?  
-   *H~1~: State resilience moderate the association between stress and depression, such that the linear relationship between stress and depression is weaker among individuals with higher state resilience.*
-1. Does state resilience moderate the association between stress and anxiety?   
-   *H~1~: State resilience moderate the association between stress and anxiety, such that the linear relationship between stress and anxiety is weaker among individuals with higher state resilience.*
-1. Does state resilience moderate the association between stress and burnout?  
-   *H~1~: State resilience moderate the association between stress and burnout*, such that the linear relationship between stress and burnout is weaker among individuals with higher state resilience.
+**HA1.** Outcome-based resilience is positively correlated with state
+resilience. Outcome-based resilience is the reversed residual of the
+psychological outcomes regressed on stressor exposure, and state resilience is
+the total score of the Resilience Evaluation Scale (RES).
+
+**HA2.** Latent stressor exposure, indicated by the general daily and
+health-related stressor inventories, is positively associated with depression,
+anxiety, and burnout.
+
+**HA3.** State resilience moderates the association between latent stressor
+exposure and depression, anxiety, and burnout, such that the association is
+weaker at higher levels of state resilience.
 
 :::
 

@@ -21,3 +21,5 @@ _freeze/*
 # Only track specific renv artifact
 renv/*
 !renv/activate.R
+
+**/*.quarto_ipynb
