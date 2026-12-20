@@ -9,77 +9,17 @@ citation:
 
 ## Background
 
-Negative emotions and adversities are common in daily life, yet some people tend to cope better than others. The capacity to adapt and bounce back from adverse experiences is termed resilience, for which there is no universally agreed definition. @vella2019theoretical frames resilience as a process involving both the occurrence of adversity and the mitigation of its effects to produce positive outcomes. From a process perspective, it is useful to distinguish resilience as a trait from resilience as a state. Trait resilience is a stable psychological characteristic, while state resilience is an adaptive response that varies with context and time. An alternative, outcome-based perspective, views resilience as the achievement of positive adaptation in the face of risk. This proposal begins by defining the boundary of adversity and positive outcomes, conceptualizing resilience, outlining how resilience will be measured, to identifying key research issues relevant to its role as a moderator in the relationship between stress and mental health.
+Mental disorders are among the leading contributors to global disability, and the economic case for action rests mainly on lost productivity rather than on treatment cost. Depression and anxiety account for a large share of years lived with disability worldwide [@Rehm2019], and global projections place the cost of mental disorders in the trillions of US dollars by 2030, driven largely by absenteeism and presenteeism [@evanslacko2016; @cao2026a]. The burden falls disproportionately on working age, which is why scaling up effective treatment is argued to return more in economic output than it costs [@chisholm2016].
 
-### The Definition of Adversity and Positive Outcomes
+In Indonesia, the adult burden is documented through screening rather than diagnosis. Repeated national health surveys measured non-specific mental emotional disorder among people aged 15 years and above at 11.6% in 2007, 6.0% in 2013, and 9.8% in 2018 [@idaiani2020a], and analyses of the most recent national round continue to show depression prevalence that varies by residence and region [@rahayu2025a]. The only nationally representative diagnostic survey, I-NAMHS 2022, is confined to adolescents aged 10 to 17 years, among whom about one third met criteria for at least one disorder in the preceding 12 months [@erskine2024a]. Service use in that age group was low [@wahdi2025a]. Adult evidence is therefore screening-based, and the treatment gap it implies is wide. Only a small minority of people with a mental disorder receive any treatment, and the mental health workforce remains extremely thin. COVID-19 amplified the problem, raising anxiety and depressive symptoms in the general population [@windarwati2023; @orlin2023] and among migrant workers [@harjana2021], with the effect concentrated among lower socioeconomic groups [@tampubolon2021covid]. Even before the pandemic, @hanum2022indonesian reported substantial proportions of older adults with stress (46.3%) and depression (31.7%). Policy instruments exist, including the Mental Health Act of 2014 and subsequent ministerial regulations, but their implementation has been described as stagnant [@hartono2018tracking; @tampubolon2021covid], and digital counselling platforms expanded during the pandemic remain the main service innovation [@ifdil2020online].
 
-This study refers to adversity as the presence of challenging or harmful circumstances that require psychological adaptation. Conceptually, adversity is the interface between external risk factors and the individual's subjective experience of difficulty [@vella2019theoretical]. While adversity can be examined in terms of statistical associations between adverse life events and adjustment, it may also be identified without a formal statistical threshold, for example through self-reported experiences of significant difficulty. In this study, adversity is quantified as the degree of perceived difficulty, implying adversity as an ongoing or recurrent challenge in daily life [@vella2019theoretical]. Perceived difficulty will be measured using the Perceived Stress Scale (PSS-10), which has been adapted and validated for use in the Indonesian population.
+What is missing is evidence about adults of working age. The Indonesian literature is organised around older adults, adolescents, and healthcare workers. Outside the health sector, occupational studies are few, small, and single-site. Burnout has been compared between civil servants and state-owned enterprise employees in North Maluku [@attiyah2026], and work engagement examined among teachers exposed to workplace bullying in Bandung [@rahmawati2026]. No representative estimate of occupational stress or burnout exists for the general working-age population, even though this group concentrates the employment, financial, and health-related stressors that carry the economic burden described above. Household income and depressive and anxiety symptoms are related bidirectionally over time [@satrya2026], and sociodemographic disparities in depressive symptoms are measurable [@susanti2026].
 
-Positive outcomes are defined as indicators of successful adaptation following adversity, such as maintaining, regaining, or surpassing prior levels of psychological and social functioning. Following @vella2019theoretical, a positive outcome may include prevention of mental illness, reduction in symptom severity, or sustained subjective well-being despite exposure to risk. Our study operationalizes positive outcomes as lower levels of depression, anxiety, and burnout. Each outcome will be measured by Patient Health Questionnaire-9 (PHQ-9) for depression, Generalized Anxiety Disorder-7 (GAD-7) for anxiety, and Maslach Burnout Inventory (MBI) for burnout, which have also been adapted and validated for use in the Indonesian population.
+Stressors may differ in kind, and we simplify it into general daily stressors and health-related stressors. General daily stressors are routine hassles and life events such as financial problems, workplace conflict, and bereavement. Health-related stressors are adversity arising from health concerns in the respondent, their family, and close relatives [@veer2021psycho]. The two families differ in time course. Daily stressors accumulate and recur, while health-related stressors cluster around illness episodes in the household. This study assumes that both families reflect one underlying exposure to adversity, and that neither inventory alone carries a respondent's total burden. It therefore administers the general daily stressor inventory and the health-related stressor inventory separately and models them as two indicators of a single latent stressor exposure. Moderation by resilience is tested on that latent exposure.
 
-### The Definition of Resilience
+Resilience is the most plausible buffer in this relationship, but how it should be measured remains unsettled. Resilience is defined variously as a trait, as a process, and as an outcome [@kalisch2017]. The outcome-based reading is the reference point of the resilience framework and is operationalised either by tracking mental health against fluctuating stressor exposure [@kalisch2021] or by treating resilience as residual variance in functioning after regressing it on adversity exposure [@marquez2023]. Resilience is concurrently associated with lower burnout both in physicians and in the general working population [@west2020resilience]. Evidence that resilience buffers stress is nevertheless thinner than often assumed. Protective factors frequently act compensatorily rather than as buffering interactions [@hogye2022], and in burnout research resilience is more often modelled as a mediator than as a moderator [@serro2021]. Measurement adds a further complication. Resilience scales operationalise different constructs [@huerzeler2025], and scale scores overlap substantially with depression and stress themselves [@kyriazos2018a]. A residual index and a scale-based index such as the Resilience Evaluation Scale (RES) have, to our knowledge, never been compared on the same sample, although convergence between them cannot be assumed. This study therefore compares the two operationalisations, relates latent stressor exposure to depression, anxiety, and burnout, and tests whether state resilience buffers that association.
 
-Building on the definitions of adversity and positive outcomes, resilience refers to the capacity to adapt effectively to negative setback in life. @Bonanno2008 distinguishes resilience from recovery: recovery implies the presence of pathological symptoms that gradually dissipate over time, whereas resilience describes the ability to maintain well-being equilibrium in the face of adversity. Importantly, resilience is distinct from merely the absence of psychological problems. Resilient individuals may experience temporary perturbations in daily functioning, such as sporadic preoccupations, restless sleep, or transient sadness, without developing a disorder.
-
-@infurna2016resilience notes that resilience can also be observed in individuals recovering from psychological disorders, suggesting that resilience functions both as a stable trait and as a dynamic state that facilitates recovery. Both @Bonanno2008 and @infurna2016resilience conceptualize resilience along a continuum, where trait resilience establishes a baseline threshold against adversity, and state resilience serves as a dynamic buffer connecting baseline capacity to recovery outcomes. @Luthar2000 emphasizes the importance of defining resilience as a trait or state, proposing the state of resilience as "*a dynamic process encompassing positive adaptation within the context of significant adversity.*"
-
-To illustrate these concepts, @fig-define-resilience presents a hypothetical model of how trait and state resilience contribute to the trajectory of well-being over time. In this model, trait resilience represents the underlying psychological capacity to withstand adversity, while state resilience functions as a buffer that promotes recovery and adaptation when negative setbacks occur. These theoretical distinctions guide the operationalization of resilience in this study, linking conceptual understanding to measurable constructs.
-
-```{r}
-#| label: fig-define-resilience
-#| fig.cap: "Theoretical conceptualization on how resilience affects the well-being trajectory over time"
-#| out.width: "80%"
-#| fig-align: "center"
-
-knitr::include_graphics("../../fig/resilience-define-resilience.drawio.png")
-
-```
-
-### Constituents of Resilience
-
-Resilience is supported by three interrelated psychological factors, namely secure attachment, positive emotions, and a sense of purpose in life [@rutten2013resilience]. These factors form the foundation of mental health, helping individuals maintain well-being when facing adversity and facilitating the recovery process. Secure attachment, established through early caregiver-child interactions, provides children with an internal working model for interpreting social relationships and managing emotions [@atwool2006attachment]. Positive emotions enhance coping capacity, build trust, and strengthen life satisfaction even under stress [@Cohn2009; @Waugh2020]. Meanwhile, a sense of purpose fosters well-being, guiding personal growth and promoting optimism [@Kaczmarek2017; @Kim2021].
-
-Secure attachment emerges during early childhood as a product of consistent, responsive caregiving, forming an internal working model that guides how children perceive themselves, others, and the environment [@rutten2013resilience; @atwool2006attachment]. Children with secure attachment tend to see themselves as worthy, others as reliable, and challenges as manageable. This internal model facilitates the effective self-regulation, emotional understanding, and social competence, which are critical for navigating adversity. As the internal model consolidates by around age five, it continues to influence the child's capacity to respond adaptively to stress and develop resilience throughout life. Secure attachment empowers children with self-regulation, empathy, and the capacity to manage interpersonal relationships [@atwool2006attachment].
-
-Positive emotions play a crucial role in psychological well-being and resilience, often outweighing the impact of negative emotions in promoting mental health [@rutten2013resilience; @Cohn2009]. Experiencing positive emotions, even temporarily, enhances trust, compassion, and adaptive coping, also strengthens the link between resilient traits and life satisfaction [@Cohn2009; @Nylocks2018; @Waugh2020]. Positive emotions also buffer the perception of adversity, facilitating recovery from stress [@Waugh2015]. While individual differences exist, these variations are modest once social and interpersonal stressors are accounted for. In sum, cultivating positive emotions supports coping processes and contributes to the development and maintenance of a resilient state [@Tugade2006].
-
-Beyond secure relationships or moments of happiness, having a clear and enduring purpose in life promotes a deeper and more lasting contribution to resilience [@rutten2013resilience; @Kaczmarek2017]. Such a purpose gives direction, encourages the pursuit of personally meaningful goals, and supports the development of the innate potential. Over time, maintaining the sense of purpose contribute to well-being by fostering optimism and lowering the risk of depression and loneliness [@Kim2021]. When individuals feel connected to their values and life direction, religion and spirituality can play an important role in reinforcing resilience, particularly for those who have limited opportunities for social interaction [@Chan2018; @rutten2013resilience]. While the drive to find meaning in life is unique to each person and often deeply personal [@Disabato2016], it does not depend solely on internal reflection. Shaping one's surroundings to encourage purposeful action can also strengthen resilience and help maintain a coherent sense of self and the world [@rutten2013resilience].
-
-```{r}
-#| label: fig-seven-pillars
-#| fig.cap: "Seven pillars of a resilient state, as adapted from @precious2019mental also @rutten2013resilience"
-#| out.width: "90%"
-#| fig-align: "center"
-
-knitr::include_graphics("../../fig/resilience-seven-pillars.drawio.png")
-
-```
-
-Considering resilience as a dynamic psychological state, several factors contribute to its development. @precious2019mental proposed seven main pillars supporting resilience, which can be derived from the three psychological factors introduced by @rutten2013resilience. In @fig-seven-pillars, five pillars are attributed to secure attachment, while the remaining two reflect positive emotion and purpose in life, respectively.
-
-First, secure attachment between children and parental figures positively correlates with resilience [@Gilliom2002; @Viddal2015; @Shi2020], mediated by the development of effortful control. Effortful control is a volitional ability to generate adaptive responses that reflects self-regulation. Children with secure attachments are more likely to develop effective self-regulation, which reduces tendencies toward aggression [@Stifter2008; @Liu2004]. While @Gilliom2002 observed this association primarily in boys, @Shi2020 demonstrated that in adults, gender differences in self-regulation are minimal, suggesting that early secure attachment fosters self-regulatory capacities across gender in later life [@Heylen2016]. Longitudinal research indicates that effortful control in early adolescence correlates with resilience at each time point, although both traits may fluctuate over time [@Nair2020; @Eisenberg2009]. Collectively, secure attachment promotes the consolidation of self-control, which serves as a foundation for resilient behaviors.
-
-Second, emotion regulation is a central component in developing resilience that is deeply influenced by the quality of attachment between children and their caregivers [@Cassidy1994]. From the first year of life, children begin to form internal working models based on their interactions with caregivers. Internal working model is a mental representations of how the world responds to their emotional needs. Securely attached children learn to expect that their feelings will be acknowledged and supported. This reliable responsiveness encourages children to express and discuss their emotions openly, fostering the development of effective strategies for managing emotional responses from caregivers. Those with avoidant attachment tend to repress emotions and recall negative experiences in a muted way, while children with anxious attachment vividly remember negative events and remain preoccupied with them [@bowlby1973attachment; @hinde1996attachment; @bretherton2013origins; @Mikulincer2019]. Both avoidant and anxious attachment patterns are associated with fragile emotion-regulation abilities and a reduced capacity to cope with prolonged or uncontrollable stressors. Emotion regulation develops as a specialized skill that integrates both child's temperament and child-parent attachment, allowing children to exercise attentional control and cognitive reappraisal to manage emotional responses. By reducing the intensity and duration of negative emotion, these strategies help maintain psychological balance and contribute to the emergence of a resilient state [@kay2016emotion].
-
-Third, effective coping fosters psychological growth by enabling individuals to adapt through consistent exposure to daily stressors. The emergence of a resilient state depends not only on the availability of intrinsic and extrinsic factors, but also on the experience of manageable stress that actively strengthens regulatory capacity [@DiCorcia2011]. A gradual exposure to such stressors challenges individuals to push their limits, and in turn fostering endurance and more effective coping skills. This process provides opportunities to practice adaptive responses that incrementally improve resilience. Within this dynamic, positive emotions plays a critical role in reconciling negative emotions during moments of stress, thereby facilitating the use of mature coping strategies [@Ong2006]. In addition, adaptive self-reflection serves as a key mechanism for reinforcing resilience. This reflective practice involves five sequential steps, namely cultivating emotional awareness, identifying trigger, reappraising the stressor, evaluating the response, and adopting a future-oriented perspective [@Crane2018; @Goodvin2008; @hamarta2009attachment]. The first three steps focus on understanding and responding to the immediate situation, while the latter two emphasize growth and preparedness for future challenges. Emotional awareness entails recognizing internal shifts in reaction to triggering events. Trigger identification helps establish the causal link between stressors and responses. Reappraisal leverages these insights to frame stressors in a more constructive light, enabling a more goal-aligned reaction. Response evaluation is an emotionally distanced review of the situation aimed at improving the effectiveness of future responses. Finally, future-oriented planning emphasizes actionable strategies to address similar challenges moving forward. Through consistent practice of these processes, individuals not only process adversity more effectively but also sustain psychological stability over time [@Tronick2015].
-
-Fourth, self-efficacy develops from early-life experiences of secure attachment, which lay the foundation for positive internal working models that guide a positive self-perception. Self-efficacy represents an individual's belief in their ability to attain desired goals, shaped by self-referent expectations and the capacity for reflective thought [@Bandura1978]. Self-efficacy is inherently task-specific, meaning a person may display strong confidence in one domain yet feel uncertain in another. Processing high self-efficacy equips individuals to recover from setbacks, maintain sustained effort under pressure, and respond constructively to negative feedback [@heslin2006self]. In contrast, low self-efficacy often heightens vulnerability to anxiety or depression, as individuals may interpret feedback through assumptions of incompetence or incapacity. Empirical evidence indicates that both self-efficacy and self-care serve as partial mediators between attachment style and resilience, suggesting that secure attachment fosters a strong, positive belief in personal capability [@Bender2018]. Confidence in one's capacity promotes effective behavior, which in turn validates and strengthens that belief [@Bandura1996]. In this way, self-efficacy fuels affective, motivational, and behavioral mechanisms that enable individuals to sustain resilient attitudes and adaptive behaviors amidst challenging circumstances [@Schwarzer2012].
-
-Fifth, social support is intrinsically linked to social competencies that originate from early child-parent attachment experiences. A secure attachment fosters the development of a positive internal working model of the social environment, which strengthens the belief in the availability and reliability of social support. Conversely, insecure attachment often results in a negative working model, characterized by fear of intimacy and a tendency toward social withdrawal. These working models are foundational to the maturation of social competencies, which @Mallinckrodt2005 defines as the essential skills for establishing and maintaining supportive social relationships. Two central components of these competencies are social self-efficacy and emotional awareness. Social self-efficacy is the confidence to initiate and cultivate connections from initial acquaintances. Emotional awareness is the ability to recognize and understand one's own emotions and those of others. Individuals with secure attachment and a positive working model generally display higher levels of these competencies, while those with a negative working model often show deficits in one or both. For example, an anxious attachment style is frequently associated with social uncertainty, a sense of powerlessness, and difficulty sustaining close relationships. In contrast, avoidant attachment may manifest as affective disengagement, where individuals repress emotional perception [@Mallinckrodt2005]. Maintaining strong social ties is critical for securing access to both psychological and material resources, thereby enhancing one's capacity to cope with adversity [@Cohen2004]. As argued by @sippel2015does, social support serves as a moderating factor for genetic and environmental vulnerabilities, enabling individuals to display resilience. Such support fosters stress-regulating behaviors, bolsters self-confidence, encourages mature coping strategies, promotes effective emotion regulation, and strengthens the resilient state.
-
-### Observing Trait and State Resilience
-
-Resilience, both as a trait and state, contributes to maintaining psychological well-being by reducing or buffering the negative effects from experiencing adversities. @hu2015meta characterized trait resilience as more innate and stable, which supports classifying individuals into resilient and less resilient groups. However, measuring resilience only as a trait risks underestimating its occurrence and variability in the population. For example, @GhaneiGheshlagh2017 reported high heterogeneity across studies that used instruments such as the CD-RISC^[Connor-Davidson Resilience Scale; 25 items], the RSA^[Resilience Scale for Adults; 33 items], and the ERS^[Essential Resilience Scale; 15 items]; this heterogeneity may reflect differences in instruments, study samples, timing of assessment, and contextual factors rather than a single source. Both @GhaneiGheshlagh2017 and Hu et al. [-@hu2015meta] noted that higher resilience is associated with lower depression, anxiety, and negative affect.
-
-This research focuses on state resilience in favor of policy-making and intervention relevance. State resilience is potentially modifiable and therefore a plausible target for programs intended to reduce the mental health impact of adversity. While trait resilience is valuable for identifying at-risk groups, state resilience offers actionable targets for interventions and mental health policies. Operationally, state resilience will be treated as a time-varying construct and measured with scales that are sensitive to change and validated for the Indonesian context. This is to ensure that the findings can inform strategies to strengthen adaptive responses to stress and adversity.
-
-## Key Issues
-
-Resilience refers to the dynamic capacity of individuals to adapt and recover in the face of adversity, shaped by interacting biological, physiological, social, and ecological factors [@ungar2020resilience]. It encompasses promotive and protective processes such as secure attachment, positive emotion, and a sense of purpose [@rutten2013resilience]. Resilience is supported by mechanisms of homeostatic plasticity and emotional regulation [@vella2019theoretical; @liu2018biological].
-
-Empirical studies consistently demonstrate that higher resilience is associated with lower levels of depression, anxiety, and burnout [@hu2015meta]. Burnout, which shares overlapping features with depression and anxiety, may represent a converging pathway through which stress affects mental health [@meier2022meta; @koutsimani2019relationship]. In acute crises, such as the COVID-19 pandemic, individuals with greater resilience report less distress and better adaptation to abrupt changes [@barzilay2020resilience].
-
-In Indonesia, COVID-19 has exacerbated existing mental health challenges, particularly among lower socioeconomic groups [@tampubolon2021covid]. Even prior to the pandemic, @hanum2022indonesian reported substantial proportions of older adults with stress (46.3%) and depression (31.7%). Given the high prevalence of mental health symptoms, limited service access, and the potential protective role of resilience, this study seeks to address the central question:
+Given the high prevalence of mental health symptoms, limited service access, and the potential protective role of resilience, this study seeks to address the following central question.
 
 ::: {.content-visible when-profile="proposal"}
 
@@ -95,6 +35,14 @@ In Indonesia, COVID-19 has exacerbated existing mental health challenges, partic
 
 This research is primarily concerned with examining how variation in resilience may buffer the relationship between stress exposure and mental health outcomes. The findings are intended to inform interventions and policies targeting populations at highest risk of stress-related mental health problems.
 
+::: {.content-visible when-profile="proposal"}
+
+## Problem Statement
+
+Stress-related mental health problems are common among Indonesian adults, yet the available evidence is screening-based and concentrated on older adults, adolescents, and healthcare workers. No estimate describes how stressor exposure relates to depression, anxiety, and burnout in the general working-age population. Resilience is proposed as the buffer in that relationship, but it is measured in incompatible ways. A scale-based measure and a residual-based measure have not been compared on the same sample, and evidence that resilience moderates the effect of stressors remains thin. This research therefore examines whether the two measures of resilience converge, how stressor exposure relates to depression, anxiety, and burnout, and whether state resilience weakens that relationship among working-age adults in Jakarta, West Java, and East Java.
+
+:::
+
 ## Research Questions
 
 ::: {.content-visible when-profile="rug"}
@@ -109,11 +57,9 @@ This research is primarily concerned with examining how variation in resilience 
 
 ::: {.content-visible when-profile="proposal"}
 
-1. What is the association between outcome-based resilience, measured via residual approach, and state resilience, measured with CD-RISC?
-1. What is the association between perceived stress and each mental health outcome: depression, anxiety, and burnout?
-1. Does state resilience moderate the association between stress and depression?
-1. Does state resilience moderate the association between stress and anxiety?
-1. Does state resilience moderate the association between stress and burnout?
+1. What is the association between outcome-based resilience, measured via the residual approach, and state resilience, measured with the Resilience Evaluation Scale (RES)?
+1. What is the association between latent stressor exposure, indicated by the general daily and health-related stressor inventories, and each of depression, anxiety, and burnout?
+1. Does state resilience, measured with the Resilience Evaluation Scale (RES), moderate the association between stressor exposure and each mental health outcome: depression, anxiety, and burnout?
 
 :::
 
@@ -121,7 +67,7 @@ This research is primarily concerned with examining how variation in resilience 
 
 ### General Objectives
 
-This research aims to delineate the influence of state resilience as a buffer of general health stressors in eliciting depression, anxiety, and burnout.
+This research aims, first, to compare outcome-based resilience against state resilience measured with the Resilience Evaluation Scale (RES); second, to estimate how latent stressor exposure relates to depression, anxiety, and burnout; and third, to determine whether state resilience buffers the association between stressor exposure and those outcomes.
 
 ::: {.content-hidden}
 
@@ -132,14 +78,14 @@ The general objectives of this research is as a proof of concept regarding the u
 ### Specific Objectives
 
 
-This research poses five specific objectives, each is focused as a separate
+This research poses three specific objectives, each pursued as a separate
 investigation:
 
-1. Measure the distribution of state resilience in the sampled Indonesian population using a validated instrument.
-1. Derive outcome-based resilience scores using the residual approach.
-1. Estimate the association between perceived stress and mental health outcomes, namely, depression, anxiety, and burnout.
-1. Evaluate whether state resilience moderates the association between perceived stress and each mental health outcome.
-1. Compare state resilience and outcome-based resilience to assess convergent or divergent validity.
+1. To examine the relationship between outcome-based and state resilience in order to assess their convergent and divergent validity.  
+   - Measure the distribution of state resilience in the sampled Indonesian population with the Resilience Evaluation Scale (RES).  
+   - Derive outcome-based resilience scores using the residual approach.
+1. To estimate the association between latent stressor exposure, indicated by the general daily and health-related stressor inventories, and each of depression, anxiety, and burnout.
+1. To evaluate whether state resilience moderates the association between stressor exposure and each mental health outcome: depression, anxiety, and burnout.
 
 ::: {.content-visible when-profile="rug"}
 
@@ -154,25 +100,39 @@ investigation:
 
 :::
 
-## Appeals
+## Scope
 
+This research is bounded by population, measurement, design, and analysis. The population is working-age adults aged 18 to 64 years who reside in Jakarta, West Java, or East Java and who can be reached through the internet; within this group, the survey enrols those who are employed or actively seeking work. The qualitative phase extends the population to lay adults from the same three provinces, interviewed about their lived experience of stress and resilience, and to key informants in mental health policy and practice.
 
-This research focuses on the data mining process, especially to generate new insight and knowledge (knowledge mining).  The tools used in this research shall be free to access under an open-source license, with some restriction to the source code of a more specific use cases, which will be protected under a closed-source license. The highlight of the proposed model is to use agent-based model as a general modelling framework using a graph object as its input. The following subsections shall further elaborate how the general framework and knowledge mining process can be beneficial for the institution, researchers, and general audiences.
+Measurement is confined to self-reported instruments, and outcome-based resilience is treated as a derived quantity rather than as an instrument in its own right. The design is a single cross-sectional observation followed by a qualitative phase. The following sit outside the scope of this research: clinical diagnosis; pharmacological treatment and prescription-claims data; cost, cost-effectiveness and budget impact; seasonal or time-series analysis of medicine use; dynamic simulation modelling; and inference beyond the working-age population of the three provinces.
 
-### Appeals to the Institution
+## Novelty
 
+The first contribution is methodological. Resilience is treated as a measurable state rather than as a disposition, and the two operationalisations are placed side by side so that their convergence and divergence can be examined directly rather than assumed.
 
-Firstly, this research aims to disentangle the general framework of agent-based modelling in a graph object. The general modelling framework will be useful in various cases representable as a graph object, especially a knowledge graph.  This framework is beneficial for the institution, since a patent for specific use cases would be applicable.
+The second contribution concerns measurement of exposure. Two stressor inventories are administered separately and combined as indicators of one latent exposure, so that moderation by resilience is tested against the variance the inventories share rather than against a single summed stress score.
 
-### Appeals to the Researchers
+The third contribution concerns outcomes. Depression, anxiety and burnout are modelled as related but non-interchangeable outcomes, extending earlier Indonesian burnout work beyond healthcare workers to a general working-age population.
 
+## Benefits
 
-Secondly, for researchers, the use of general modelling framework will aid in the modelling workflow. The agent-based model can be treated as a singular building block of an analytic pipeline. This will aid the researchers in generating a more flexible model by incorporating the general modelling framework.
+This research offers benefits at four levels: the institution, participants and the community, policy and practice, and the scientific community.
 
-### Appeals to the General Audiences
+### Benefits for the Institution
 
+The institution gains a worked example of how a cross-sectional survey and a qualitative phase can be combined within a single doctoral programme. The study produces a reusable measurement protocol for the Resilience Evaluation Scale (RES) in an Indonesian working-age population, together with documented field procedures for online recruitment and follow-up. These outputs support future research and teaching activity within the institution without requiring new infrastructure.
 
-Thirdly, the general audiences will gain benefits from the knowledge mining process. Generally, this research will highlight effective countermeasures against psychological stressors and psychological disorders. Furthermore, this research will yield an insight regarding improving the resilient state.
+### Benefits for Participants and the Community
+
+There is no direct clinical or financial benefit for participants in this study. Participation is voluntary and does not replace routine care. Respondents who screen positive on any of the mental health instruments are given information about available mental health services so that they can seek support if they wish. Participants in the qualitative phase receive a summary of the findings after the analysis is complete.
+
+### Benefits for Policy and Practice
+
+By modelling stressor exposure and resilience as separate constructs, the study shows how strongly overall stressor exposure is associated with depression, anxiety, and burnout in the sampled population, and how much each inventory contributes to that exposure. This may help practitioners decide where screening and support are most needed. The study does not make any effectiveness or cost-effectiveness claim; it provides descriptive and associational evidence that can inform, but not substitute for, policy evaluation.
+
+### Benefits for the Scientific Community
+
+The study contributes a direct comparison of two operationalisations of resilience, a latent-variable treatment of stressor exposure, and a joint examination of depression, anxiety, and burnout. It also extends Indonesian burnout research beyond healthcare workers to a general working-age population, and it documents a descriptive phenomenological approach to the lived experience of stress and resilience.
 
 ::: {.content-hidden unless-profile="web"}
 

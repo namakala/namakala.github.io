@@ -2,7 +2,7 @@
 *
 
 # Whitelist directory contents
-!*/*
+!*/
 
 # Track specific file formats
 !*md
